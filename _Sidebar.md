@@ -1,0 +1,42 @@
+# SmartStock - Artefatos
+
+[Home](https://github.com/Monstro-Team/SmartStock/wiki)
+
+### Projeto
+
+> :-1: [Documento de Visão](https://github.com/Monstro-Team/SmartStock/wiki/Documento-de-Vis%C3%A3o) <br>
+> :-1: [Especificação Suplementar](https://github.com/Monstro-Team/SmartStock/wiki/Especifica%C3%A7%C3%A3o-Suplementar)<br>
+> [Glossário](https://github.com/Monstro-Team/SmartStock/wiki/Glossário)<br>
+> :-1: [Modelagem de Caso de Uso](https://github.com/Monstro-Team/SmartStock/wiki/Modelagem-de-Caso-de-Uso)<br>
+> [* Lista de Itens de Trabalho]()<br>
+> [* Plano de Desenvolvimento de Software]()<br>
+> [!!! Plano de Medição]()<br>
+> [!!! Regras de Negócio]()<br>
+> [* Contrato de Operações]()<br>
+> :-1: [Plano de Iterações](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-Itera%C3%A7%C3%B5es)
+
+### Diagramas
+
+> [!!! Diagrama de Caso de Uso]()<br>
+> [* Diagrama de Sequência]()<br>
+> [!!! Modelo de Domínio]()<br>
+> [* Deployment Diagram]()<br>
+> :+1: [Diagrama Arquitetural](https://github.com/Monstro-Team/SmartStock/wiki/Diagrama-Arquitetural)
+
+### Implementação
+
+> [!!! Caderno de Arquitetura](https://github.com/Monstro-Team/SmartStock/wiki/Caderno-de-Arquitetura)<br>
+> [!!! Diagrama de Classe]()<br>
+> :100: [Folha de Estilo](https://github.com/Monstro-Team/SmartStock/wiki/Folha-de-Estilo)<br>
+> :100: [Plano de Gerenciamento de Configuração](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o)<br>
+> [!!! Projeto de Banco de Dados]()
+
+### Relato do contato com os padrões de projeto
+> [* Experiência com Padrões de Projeto GRASP e GoF]()
+
+----
+
+###### Legenda
+:100: Documento Finalizado<br>
+:+1: Documento a Melhorar<br>
+:-1: Documento Incompleto<br>
