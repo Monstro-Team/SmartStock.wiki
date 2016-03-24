@@ -3,6 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |17/03/2016|0.1|Criação do documento, adição de caso de uso|Laércio Silva|
+|24/03/2016|0.2|Edição do UC001|Gustavo Cavalcante|
 
 ----
 
@@ -65,11 +66,11 @@ Template Caso de Uso
 ### 1. Descrição de caso de uso:
 <table>
   <tr>
-    <td colspan="2"><b>UC001 - Registro de produtos</b></td>
+    <td colspan="2"><b>UC001 - Registrar produto</b></td>
   </tr>
   <tr>
     <td>Objetivo:</td>
-    <td>Registrar um produto do estoque.</td>
+    <td>Registrar um produto que será vendido.</td>
   </tr>
   <tr>
     <td>Requisitos:</td>
@@ -77,7 +78,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Atores:</td>
-    <td>Gerente</td>
+    <td>Gerente/td>
   </tr>
   <tr>
     <td>Prioridade:</td>
@@ -85,7 +86,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Pré-condição:</td>
-    <td>Estar logado e ter cadastro de fornecedor do produto no banco de dados</td>
+    <td>Estar logado na aplicação.</td>
   </tr>
   <tr>
     <td>Frequência de uso:</td>
@@ -97,11 +98,11 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Campos:</td>
-    <td>Nome do produto<br>descrição<br>quantidade<br>unidade de medida(pacote ou unidade)<br>quantidade mínima de estoque<br>preço de compra<br>localização(gaveta, x, y)</td>
+    <td>Nome do produto<br>descrição<br>quantidade mínima de estoque<br>localização(gaveta, x, y)</td>
   </tr>
   <tr>
     <td>Fluxo principal:</td>
-    <td>a) Clicar no menu principal<br>b) Selecionar registro de produto</td>
+    <td>1) Sistema exibe campos do produto a seerem preenchidos<br>2) Usuario preenche todos os campos<br>3) Usário recebe uma confirmação de cadastro<br>4) Caso de uso encerrado.</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
@@ -109,11 +110,11 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Fluxo exceção:</td>
-    <td>1)Se não existir fonecedor do produto<br>a)ir para tela de registro de fornecedor</td>
+    <td>2a)Se um dos campos não for preenchido<br>a)Mostrar qual campo não foi preenchido</td>
   </tr>
   <tr>
     <td>Validações:</td>
-    <td>Nome não nulo, preço maior de compra maior que zero, quantidade maior que zero</td>
+    <td>Nome do produto não nulo, quantidade mínima maior que zero, localização não nula.</td>
   </tr>
 </table>
 
