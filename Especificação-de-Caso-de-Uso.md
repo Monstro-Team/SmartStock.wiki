@@ -157,7 +157,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Fluxo principal:</td>
-    <td>1) Sistema exibe campos do produto a seerem editados<br>2) Usuario edita algum dos campos<br>3) Usário recebe uma confirmação de edição<br>4) Caso de uso encerrado</td>
+    <td>1) Sistema exibe lista de produtos cadastrados<br>2) Sistema exibe campos do produto a seerem editados<br>3) Usuario edita algum dos campos<br>4) Usário recebe uma confirmação de edição<br>5) Caso de uso encerrado</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
@@ -165,7 +165,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Fluxo exceção:</td>
-    <td>2a)Se um dos campos não for preenchido<br>a)Mostrar qual campo não foi preenchido</td>
+    <td>3a)Se um dos campos não for preenchido<br>a)Mostrar qual campo não foi preenchido<br>4a)Usuário cancela a ediçao<br>a)Usuário volta a lista de produtos<br></td>
   </tr>
   <tr>
     <td>Validações:</td>
