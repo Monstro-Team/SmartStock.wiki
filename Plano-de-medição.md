@@ -3,8 +3,10 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |23/03/2016|0.1|Criação do documento|Laércio Silva|
+|24/03/2016|0.2|Adição de medidas  básicas|Laércio Silva|
 
 ----
+
 ### Medidas Básicas
 |Definição|Descrição|
 |---------|---------|
@@ -15,17 +17,15 @@
 |Coleta| Responsável: Laércio
          Periodicidade: Semanalmente
          Procedimentos: Rodar a ferramenta e registrar em uma tabela a quantidade aferida.|
-|Análise|Responsável: Laércio
-         Periodicidade: Semanalmente
-         Procedimentos: Analisar números do ultimo registro e saber se a curva está subindo muito rápido ou descendo.|
+|Análise|Responsável: Laércio <br> Periodicidade: Semanalmente <br> Procedimentos: Analisar números do ultimo registro e saber se a curva está subindo muito rápido ou descendo.|
 |Meta Limites de especificação|Inferiror: Superior: Limites de controle:|
---------------------------------------------------------------------------------
-  Nome: Medição de esforço. (Linhas/ (pessoa hora))
-  Objetivo da medição: Medir a quantidade de linhas de código que uma determinada pessoa
-  escreveu em uma determinada hora.
 
-  Fórmula: (Linhas adicionadas do commit) - (Linhas retirada do commit)/(horas trabalhadas desde o ultimo commit) = Total
-  Escala(unidade?): Linhas/Hora
+|Definição|Descrição|
+|---------|---------|
+|Nome:| Medição de esforço.|
+|Objetivo da medição:| Medir a quantidade de linhas de código que uma determinada pessoa  escreveu em uma determinada hora.|
+|Fórmula:| (Linhas adicionadas do commit) - (Linhas retirada do commit)/(horas trabalhadas desde o ultimo commit) = Total
+  Escala(unidade?): (Linhas/(horas/pessoas)
   Coleta   Responsável: Todos da equipe.
            Periodicidade: Por commit.
            Procedimentos: Registrar  hora trabalhada e quantidade de linhas colocada e retiradas em uma planilha.
