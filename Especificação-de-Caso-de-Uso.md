@@ -4,6 +4,7 @@
 |----|------|---------|-------|
 |17/03/2016|0.1|Criação do documento, adição de caso de uso|Laércio Silva|
 |24/03/2016|0.2|Edição do UC001|Gustavo Cavalcante|
+|24/03/2016|0.2|Inclusão do UC002|Gustavo Cavalcante|
 
 ----
 
@@ -103,6 +104,60 @@ Template Caso de Uso
   <tr>
     <td>Fluxo principal:</td>
     <td>1) Sistema exibe campos do produto a seerem preenchidos<br>2) Usuario preenche todos os campos<br>3) Usário recebe uma confirmação de cadastro<br>4) Caso de uso encerrado.</td>
+  </tr>
+  <tr>
+    <td>Fluxo alternativo:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo exceção:</td>
+    <td>2a)Se um dos campos não for preenchido<br>a)Mostrar qual campo não foi preenchido</td>
+  </tr>
+  <tr>
+    <td>Validações:</td>
+    <td>Nome do produto não nulo, quantidade mínima maior que zero, localização não nula.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>UC002 - Atualizar produto.</b></td>
+  </tr>
+  <tr>
+    <td>Objetivo:</td>
+    <td>Alterar um ou mais campos de um produto já cadastrado.</td>
+  </tr>
+  <tr>
+    <td>Requisitos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Atores:</td>
+    <td>Gerente</td>
+  </tr>
+  <tr>
+    <td>Prioridade:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pré-condição:</td>
+    <td>Estar logado na aplicação e ter produtos cadastrados.</td>
+  </tr>
+  <tr>
+    <td>Frequência de uso:</td>
+    <td>Baixa</td>
+  </tr>
+  <tr>
+    <td>Pós-condição:</td>
+    <td>Produto cadastrado</td>
+  </tr>
+  <tr>
+    <td>Campos:</td>
+    <td>Nome do produto<br>descrição<br>quantidade mínima de estoque<br>localização(gaveta, x, y)</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal:</td>
+    <td>1) Sistema exibe campos do produto a seerem editados<br>2) Usuario edita algum dos campos<br>3) Usário recebe uma confirmação de edição<br>4) Caso de uso encerrado</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
