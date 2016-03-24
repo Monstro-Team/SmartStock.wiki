@@ -227,6 +227,60 @@ Template Caso de Uso
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td colspan="2"><b>UC004 - Visualizar produto</b></td>
+  </tr>
+  <tr>
+    <td>Objetivo:</td>
+    <td>Exibir detalhes de um produto.</td>
+  </tr>
+  <tr>
+    <td>Requisitos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Atores:</td>
+    <td>Gerente</td>
+  </tr>
+  <tr>
+    <td>Prioridade:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pré-condição:</td>
+    <td>Estar logado na aplicação e ter produtos cadastrados.</td>
+  </tr>
+  <tr>
+    <td>Frequência de uso:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pós-condição:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Campos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo principal:</td>
+    <td>1) Sistema exibe lista de produtos cadastrados<br>2) Usuário visuliza preços dos fornecedores e quantidades<br>3) Caso de uso encerrado</td>
+  </tr>
+  <tr>
+    <td>Fluxo alternativo:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo exceção:</td>
+    <td>2a)Usuário recebe mensagem que não há fornecedores que oferecem aquele produto<br></td>
+  </tr>
+  <tr>
+    <td>Validações:</td>
+    <td></td>
+  </tr>
+</table>
+
 |Definição|Informações|
 |------------|------|
 |Nome do caso de uso:|UC002 - Registro de fornecedores|
