@@ -14,9 +14,7 @@
 |Objetivo da medição:| Medir a quantidade de linhas de código ajudará a saber o tamanho do software visto que o desenvolvimento é java e não terá geração de código automática.|
 |Fórmula:| (Linhas de código atual) - (linhas de código do primeiro commit) = Total|
 |Escala:| Linhas de código|
-|Coleta| Responsável: Laércio
-         Periodicidade: Semanalmente
-         Procedimentos: Rodar a ferramenta e registrar em uma tabela a quantidade aferida.|
+|Coleta| Responsável: Laércio <br> Periodicidade: Semanalmente <br> Procedimentos: Rodar a ferramenta e registrar em uma tabela a quantidade aferida.|
 |Análise|Responsável: Laércio <br> Periodicidade: Semanalmente <br> Procedimentos: Analisar números do ultimo registro e saber se a curva está subindo muito rápido ou descendo.|
 |Meta Limites de especificação|Inferiror: Superior: Limites de controle:|
 
