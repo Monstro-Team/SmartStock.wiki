@@ -4,7 +4,7 @@
 |----|------|---------|-------|
 |17/03/2016|0.1|Criação do documento, adição de caso de uso|Laércio Silva|
 |24/03/2016|0.2|Edição do UC001|Gustavo Cavalcante|
-|24/03/2016|0.2|Inclusão do UC002|Gustavo Cavalcante|
+|24/03/2016|0.3|Inclusão do UC002, UC003, UC004|Gustavo Cavalcante|
 
 ----
 
