@@ -80,7 +80,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Atores:</td>
-    <td>Gerente/td>
+    <td>Gerente</td>
   </tr>
   <tr>
     <td>Prioridade:</td>
@@ -104,7 +104,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Fluxo principal:</td>
-    <td>1) Sistema exibe campos do produto a seerem preenchidos<br>2) Usuario preenche todos os campos<br>3) Usário recebe uma confirmação de cadastro<br>4) Caso de uso encerrado.</td>
+    <td>1) Sistema exibe campos do produto a seerem preenchidos<br>2) Usuario preenche todos os campos<br>3) Usuário recebe uma confirmação de cadastro<br>4) Caso de uso encerrado.</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
@@ -158,7 +158,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Fluxo principal:</td>
-    <td>1) Sistema exibe lista de produtos cadastrados<br>2) Sistema exibe campos do produto a seerem editados<br>3) Usuario edita algum dos campos<br>4) Usário recebe uma confirmação de edição<br>5) Caso de uso encerrado</td>
+    <td>1) Sistema exibe lista de produtos cadastrados<br>2) Sistema exibe campos do produto a seerem editados<br>3) Usuario edita algum dos campos<br>4) Usuário recebe uma confirmação de edição<br>5) Caso de uso encerrado</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
@@ -274,7 +274,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Fluxo exceção:</td>
-    <td>2a)Usuário recebe mensagem que não há fornecedores que oferecem aquele produto<br></td>
+    <td>1) Usuário recebe mensagem que não há produtos cadastrados.<br>2a) Usuário recebe mensagem que não há fornecedores que oferecem aquele produto<br></td>
   </tr>
   <tr>
     <td>Validações:</td>
@@ -333,5 +333,167 @@ Template Caso de Uso
   <tr>
     <td>Validações:</td>
     <td>Nome do fornecedor não nulo, cpf ou cnpj valido</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>UC006 - Atualizar fornecedor</b></td>
+  </tr>
+  <tr>
+    <td>Objetivo:</td>
+    <td>Alterar algum dos campos de um fornecedor registrado.</td>
+  </tr>
+  <tr>
+    <td>Requisitos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Atores:</td>
+    <td>Gerente/td>
+  </tr>
+  <tr>
+    <td>Prioridade:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pré-condição:</td>
+    <td>Estar logado na aplicação e possui fornecedores registrados.</td>
+  </tr>
+  <tr>
+    <td>Frequência de uso:</td>
+    <td>Baixa</td>
+  </tr>
+  <tr>
+    <td>Pós-condição:</td>
+    <td>Fornecedor atualizado.</td>
+  </tr>
+  <tr>
+    <td>Campos:</td>
+    <td>Cpf ou Cnpj<br>Nome do fornecedor<br>descrição</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal:</td>
+    <td>1) Sistema exibe lista de fornecedores registrados. 2) Sistema exibe campos do fornecedor a serem atualizados.<br>3) Usuário altera algum dos campos.<br>4) Usuário recebe uma confirmação de alteração.<br>5) Caso de uso encerrado.</td>
+  </tr>
+  <tr>
+    <td>Fluxo alternativo:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo exceção:</td>
+    <td>2a) Se um dos campos obrigatorios nao forem preenchidos<br>a) Mostrar ao usuário campos não preenchidos</td>
+  </tr>
+  <tr>
+    <td>Validações:</td>
+    <td>Nome do fornecedor não nulo, cpf ou cnpj valido</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>UC007 - Deletarfornecedor</b></td>
+  </tr>
+  <tr>
+    <td>Objetivo:</td>
+    <td>Excluir um fornecedor registrado.</td>
+  </tr>
+  <tr>
+    <td>Requisitos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Atores:</td>
+    <td>Gerente/td>
+  </tr>
+  <tr>
+    <td>Prioridade:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pré-condição:</td>
+    <td>Estar logado na aplicação e possui fornecedores registrados.</td>
+  </tr>
+  <tr>
+    <td>Frequência de uso:</td>
+    <td>Baixa</td>
+  </tr>
+  <tr>
+    <td>Pós-condição:</td>
+    <td>Fornecedor atualizado.</td>
+  </tr>
+  <tr>
+    <td>Campos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo principal:</td>
+    <td>1) Sistema exibe lista de fornecedores registrados. 2) Usuário confirma exclusão de um fornecedor.<br>3) Usuário confirma a exclusão de um fornecedor.<br>4) Usuário recebe uma confirmação de exclusao.<br>5) Caso de uso encerrado.</td>
+  </tr>
+  <tr>
+    <td>Fluxo alternativo:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo exceção:</td>
+    <td>3a) Usuário cancelar a exclusao<br>a) Volta a lista de forncedores registrados</td>
+  </tr>
+  <tr>
+    <td>Validações:</td>
+    <td>/td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>UC008 - Visualizar fornecedor</b></td>
+  </tr>
+  <tr>
+    <td>Objetivo:</td>
+    <td>Exibir detalhes de um fornecedor.</td>
+  </tr>
+  <tr>
+    <td>Requisitos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Atores:</td>
+    <td>Gerente</td>
+  </tr>
+  <tr>
+    <td>Prioridade:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pré-condição:</td>
+    <td>Estar logado na aplicação e ter fornecedores cadastrados.</td>
+  </tr>
+  <tr>
+    <td>Frequência de uso:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pós-condição:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Campos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo principal:</td>
+    <td>1) Sistema exibe lista de fornecedores cadastrados<br>2) Usuário visuliza as compras vinculadas aquele fornecedor<br>3) Caso de uso encerrado</td>
+  </tr>
+  <tr>
+    <td>Fluxo alternativo:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo exceção:</td>
+    <td>1a) Usuário recebe mensagem que não há fornecedores cadastrados<br>2a) Usuário recebe mensagem que não há compras vinculadas aquele fornecedor<br></td>
+  </tr>
+  <tr>
+    <td>Validações:</td>
+    <td></td>
   </tr>
 </table>
