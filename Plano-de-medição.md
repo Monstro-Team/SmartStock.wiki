@@ -9,8 +9,7 @@
 |Definição|Descrição|
 |---------|---------|
 |Nome:| Medição de Tamanho do Software.(Linhas de código)|
-|Objetivo da medição:| Medir a quantidade de linhas de código ajudará a saber o tamanho
-do software visto que o desenvolvimento é java e não terá geração de código automática.|
+|Objetivo da medição:| Medir a quantidade de linhas de código ajudará a saber o tamanho do software visto que o desenvolvimento é java e não terá geração de código automática.|
 |Fórmula:| (Linhas de código atual) - (linhas de código do primeiro commit) = Total|
 |Escala:| Linhas de código|
 |Coleta| Responsável: Laércio
@@ -19,10 +18,7 @@ do software visto que o desenvolvimento é java e não terá geração de códig
 |Análise|Responsável: Laércio
          Periodicidade: Semanalmente
          Procedimentos: Analisar números do ultimo registro e saber se a curva está subindo muito rápido ou descendo.|
-|Meta Limites de especificação|
-  Inferiror
-  Superior
-  limites de controle:|
+|Meta Limites de especificação|Inferiror: Superior: Limites de controle:|
 --------------------------------------------------------------------------------
   Nome: Medição de esforço. (Linhas/ (pessoa hora))
   Objetivo da medição: Medir a quantidade de linhas de código que uma determinada pessoa
