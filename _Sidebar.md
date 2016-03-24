@@ -10,7 +10,7 @@
 > :-1: [Modelagem de Caso de Uso](https://github.com/Monstro-Team/SmartStock/wiki/Modelagem-de-Caso-de-Uso)<br>
 > [* Lista de Itens de Trabalho]()<br>
 > [* Plano de Desenvolvimento de Software]()<br>
-> [!!! Plano de Medição]()<br>
+> [ Plano de Medição](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-medi%C3%A7%C3%A3o)<br>
 > [!!! Regras de Negócio]()<br>
 > [* Contrato de Operações]()<br>
 > :-1: [Plano de Iterações](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-Itera%C3%A7%C3%B5es)
