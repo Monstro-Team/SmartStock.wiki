@@ -121,7 +121,7 @@ Template Caso de Uso
 
 <table>
   <tr>
-    <td colspan="2"><b>UC002 - Atualizar produto.</b></td>
+    <td colspan="2"><b>UC002 - Atualizar produto</b></td>
   </tr>
   <tr>
     <td>Objetivo:</td>
@@ -149,7 +149,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Pós-condição:</td>
-    <td>Produto cadastrado</td>
+    <td>Produto editado</td>
   </tr>
   <tr>
     <td>Campos:</td>
@@ -170,6 +170,60 @@ Template Caso de Uso
   <tr>
     <td>Validações:</td>
     <td>Nome do produto não nulo, quantidade mínima maior que zero, localização não nula.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>UC003 - Deletar produto</b></td>
+  </tr>
+  <tr>
+    <td>Objetivo:</td>
+    <td>Excluir um produto já cadastrado.</td>
+  </tr>
+  <tr>
+    <td>Requisitos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Atores:</td>
+    <td>Gerente</td>
+  </tr>
+  <tr>
+    <td>Prioridade:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pré-condição:</td>
+    <td>Estar logado na aplicação e ter produtos cadastrados.</td>
+  </tr>
+  <tr>
+    <td>Frequência de uso:</td>
+    <td>Baixa</td>
+  </tr>
+  <tr>
+    <td>Pós-condição:</td>
+    <td>Produto excĺuído.</td>
+  </tr>
+  <tr>
+    <td>Campos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo principal:</td>
+    <td>1) Sistema exibe lista de produtos cadastrados<br>2) Usuario confirma exclusão de um produto<br>3) Usuário recebe uma confirmação de exclusão<br>4) Caso de uso encerrado</td>
+  </tr>
+  <tr>
+    <td>Fluxo alternativo:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo exceção:</td>
+    <td>3a)Usuário cancelar a exclusão<br>a)Volta a lista de produtos cadastrados</td>
+  </tr>
+  <tr>
+    <td>Validações:</td>
+    <td></td>
   </tr>
 </table>
 
