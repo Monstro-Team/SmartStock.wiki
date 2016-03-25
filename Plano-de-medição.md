@@ -16,7 +16,7 @@
 |Escala:| Linhas de código|
 |Coleta| Responsável: Laércio <br> Periodicidade: Semanalmente <br> Procedimentos: Rodar a ferramenta e registrar em uma tabela a quantidade aferida.|
 |Análise|Responsável: Laércio <br> Periodicidade: Semanalmente <br> Procedimentos: Analisar números do ultimo registro e saber se a curva está subindo muito rápido ou descendo.|
-|Meta Limites de especificação|Inferiror: Superior: Limites de controle:|
+|Meta Limites de especificação|Inferiror: <br> Superior: <br> Limites de controle:|
 
 |Definição|Descrição|
 |---------|---------|
