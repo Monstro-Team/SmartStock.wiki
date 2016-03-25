@@ -22,31 +22,17 @@
 |---------|---------|
 |Nome:| Medição de esforço.|
 |Objetivo da medição:| Medir a quantidade de linhas de código que uma determinada pessoa  escreveu em uma determinada hora.|
-|Fórmula:| (Linhas adicionadas do commit) - (Linhas retirada do commit)/(horas trabalhadas desde o ultimo commit) = Total
-  Escala(unidade?): (Linhas/(horas/pessoas)
-  Coleta   Responsável: Todos da equipe.
-           Periodicidade: Por commit.
-           Procedimentos: Registrar  hora trabalhada e quantidade de linhas colocada e retiradas em uma planilha.
-  Análise  Responsável: Laércio
-           Periodicidade: Semanalmente
-           Procedimentos: Criar gráficos da semana, de cada pessoa e outro da equipe inteira.
-  Meta Limites de especificação
-    Inferiror
-    Superior
-    limites de controle:
---------------------------------------------------------------------------------
-Nome: Medição de duração.
-Objetivo da medição: Medir a duração do projeto e estimar em quanto tempo o projeto irá acabar e quanto irá custar.
+|Fórmula:| (Linhas adicionadas do commit) - (Linhas retirada do commit)/(horas trabalhadas desde o ultimo commit) = Total|
+|Escala:| (Linhas/(horas/pessoas)|
+|Coleta|Responsável: Todos da equipe.<br> Periodicidade: Por commit. <br> Procedimentos: Registrar  hora trabalhada e quantidade de linhas colocada e retiradas em uma planilha.|
+|Análise|Responsável: Laércio <br> Periodicidade: Semanalmente <br> Procedimentos: Criar gráficos da semana, de cada pessoa e outro da equipe inteira.|
+|Meta Limites de especificação|Inferiror <br> Superior <br> limites de controle:|
 
-Fórmula:
-Coleta Responsável:
-       Periodicidade:
-       Procedimentos:
-Análise  Responsável:
-       Periodicidade:
-       Procedimentos:
-Meta Limites de especificação
-Inferiror
-Superior
-limites de controle:
-------------------------------
+|Definição|Descrição|
+|---------|---------|
+|Nome:| Medição de duração.|
+|Objetivo da medição:| Medir a duração do projeto e estimar em quanto tempo o projeto irá acabar e quanto irá custar.|
+|Fórmula:||
+|Coleta| Responsável: <br> Periodicidade: <br> Procedimentos:|
+|Análise|  Responsável: <br> Periodicidade: <br> Procedimentos:|
+|Meta Limites de especificação|Inferiror <br> Superior <br> limites de controle:|
