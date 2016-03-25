@@ -2,9 +2,30 @@
 
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
-|17/03/2016|0.1|Criação do documento e adicionada uma palavra|Laércio Silva|
+|17/03/2016|0.1|Criação do documento e adição da palavra transponder|Laércio Silva|
+|25/03/2016|0.2|Reformulação do Documento<br>Adição de termos|Jonathan Rufino|
 
 ---
-### 1.Glossário
-#### 1.1 Transpoder:
-Chip de rádio frequência presente em chaves de carros fabricados apartir de 1999. O transponder é um dispositivo no qual é salva a senha de partida do carro, sem ele o carro não liga.
+
+### 1. Siglas
+
+|Sigla|Significado|Descrição|
+|:---:|-----------|---------|
+|MVC|_Model, View, Controller_|Modelo arquitetural para aplicações WEB|
+|FGA|Faculdade do Gama|Campus do Gama da Universidade de Brasília|
+|DAO|Data Acess Object|Camada de abstração para manipulação de informações presentes no banco de dados|
+||||
+||||
+
+### 2. Termos
+
+|Termo|Definição|
+|:---:|---------|
+|Transpoder|Chip de rádio frequência presente em chaves de carros fabricados apartir de 1999. O transponder é um dispositivo no qual é salva a senha de partida do carro, sem ele o carro não liga.|
+|Folha de Estilo|Padrão para estilo de escrita de código.|
+|Repositório|Local para armazenamento de código fonte.|
+|_Branch_|Ramificação a partir de um determinado ponto inicial em comum.|
+|||
+|||
+
+----
