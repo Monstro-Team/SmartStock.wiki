@@ -15,14 +15,13 @@ Elaborar Manual de Instalação no README
 
 ### Entregas
 
-:exclamation: **04/04/2016 -** Apresentação e Entrega do Trabalho 1 (1º Dia)<br>
-:exclamation: **08/04/2016 -** Apresentação e Entrega do Trabalho 1 (2º Dia)<br>
-
-**06/05/2016 -** Apresentação e Entrega do Trabalho 2 (1º Dia)<br>
-**09/05/2016 -** Apresentação e Entrega do Trabalho 2 (2º Dia)<br>
-
-**30/05/2016 -** Apresentação e Entrega do Trabalho 3 (1º Dia)<br>
-**03/06/2016 -** Apresentação e Entrega do Trabalho 3 (2º Dia)<br>
-
-**24/06/2016 -** Apresentação e Entrega do Trabalho Final (1º Dia)<br>
-**27/06/2016 -** Apresentação e Entrega do Trabalho Final (2º Dia)<br>
+|Data|Descrição|
+|:--:|---------|
+|:exclamation: 04/04/2016|Apresentação e Entrega do Trabalho 1 (1º Dia)|
+|:exclamation: 08/04/2016|Apresentação e Entrega do Trabalho 1 (2º Dia)|
+|06/05/2016|Apresentação e Entrega do Trabalho 2 (1º Dia)|
+|09/05/2016|Apresentação e Entrega do Trabalho 2 (2º Dia)|
+|30/05/2016|Apresentação e Entrega do Trabalho 3 (1º Dia)|
+|03/06/2016|Apresentação e Entrega do Trabalho 3 (2º Dia)|
+|24/06/2016|Apresentação e Entrega do Trabalho Final (1º Dia)|
+|27/06/2016|Apresentação e Entrega do Trabalho Final (2º Dia)|
