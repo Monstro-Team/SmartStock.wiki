@@ -4,7 +4,7 @@
 
 ### Projeto
 
-> :-1: [Documento de Visão](https://github.com/Monstro-Team/SmartStock/wiki/Documento-de-Vis%C3%A3o) <br>
+> :+1: [Documento de Visão](https://github.com/Monstro-Team/SmartStock/wiki/Documento-de-Vis%C3%A3o) <br>
 > :-1: [Especificação Suplementar](https://github.com/Monstro-Team/SmartStock/wiki/Especifica%C3%A7%C3%A3o-Suplementar)<br>
 > [Glossário](https://github.com/Monstro-Team/SmartStock/wiki/Glossário)<br>
 > :-1: [Modelagem de Caso de Uso](https://github.com/Monstro-Team/SmartStock/wiki/Modelagem-de-Caso-de-Uso)<br>
