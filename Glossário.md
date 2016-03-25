@@ -3,7 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |17/03/2016|0.1|Criação do documento e adição da palavra transponder|Laércio Silva|
-|25/03/2016|0.2|Reformulação do Documento<br>Adição de termos|Jonathan Rufino|
+|25/03/2016|0.2|Reformulação do Documento<br>Adição de termos e siglas|Jonathan Rufino|
 
 ---
 
