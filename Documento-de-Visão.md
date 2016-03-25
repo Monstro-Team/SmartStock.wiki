@@ -17,8 +17,8 @@ Este documento apresenta principais fatores que levarão à confecção do proje
 Em qualquer loja que presta serviços ou venda de produtos, é necessário ter um controle de mercadorias, quando esse controle é feito por um software o trabalho de gerenciar as mercadorias fica otimizado. A loja na qual o cliente presta serviço é uma loja relacionada a _chaveiro_, onde o cliente vende peças e chaves.
 
 ### 1.3 Definições, Acrônimos e Abreviações
-* FGA - Faculdade UnB Gama.
-* MVC - Model, View, Controller.
+* *FGA*: Faculdade UnB Gama.
+* *MVC*: Model, View, Controller.
 
 #### 1.4 Referências
 [1] **Template Visão**. Disponível em: <http://www.wthreex.com/rup/webtmpl/templates/req/rup_vision.htm>
