@@ -11,10 +11,10 @@
 
 ### 1. Introdução
 #### 1.1 Finalidade
-Este documento apresenta principais fatores que levarão à confecção do projeto SmartStock, que será desenvolvido pelos alunos de Desenho de Software da UnB-FGA, Gama/DF, tais como suas características, finalidades e motivos para o desenvolvimento, como exposição conclusiva de dados.
+Este documento apresenta os principais fatores que levaram ao desenvolvimento do projeto _SmartStock_. Este que será desenvolvido pelos alunos da disciplina Desenho de Software da UnB-FGA, Gama/DF. Também são apresentadas informações tais como suas características, finalidades e motivos para o desenvolvimento, como exposição conclusiva de dados.
 
 #### 1.2 Escopo
-Em qualquer loja que presta serviços ou venda de produtos, é necessário ter um controle de mercadorias, quando esse controle é feito por um software o trabalho de gerenciar as mercadorias fica otimizado. A loja na qual o cliente presta serviço é uma loja relacionada a _chaveiro_, onde o cliente vende peças e chaves.
+Em qualquer loja que presta serviços ou venda de produtos, é necessário ter um controle de mercadorias, quando esse controle é feito por um _software_ o trabalho de gerenciar as mercadorias fica otimizado. A loja na qual o cliente presta serviço é uma loja relacionada a *chaveiro*, onde o cliente vende peças e chaves.
 
 ### 1.3 Definições, Acrônimos e Abreviações
 * **FGA**: Faculdade UnB Gama.
@@ -42,15 +42,15 @@ Este documento se apresenta pelas seguintes seções:
 
 ### 2. Posicionamento
 #### 2.1 Descrição do problema
-É necessário que todo o processo da empresa seja otimizado a fim de que o serviço demore o menor tempo possível. Alem de obter o controle completo de seus produtos em estoque.
+É necessário que todo o processo da empresa seja otimizado a fim de que o serviço demore o menor tempo possível. Além de obter o controle completo de seus produtos em estoque.
 
 A tabela abaixo resume o problema a ser solucionado.
 
 |Título|Descrição|
 |----|------|
-|_O problema_|Desorganização na organização dos produtos da empresa.|
-|_Afeta_|Chaveiros.|
-|_O impacto desse problema é_|Quando não há clareza nos dados do estoque, o dono da empresa perde o controle de seus produtos.|
+|_O problema_|Falta de controle dos produtos da empresa|
+|_Afeta_|Chaveiros|
+|_O impacto desse problema é_|Quando não há clareza nos dados do estoque, o dono da empresa perde o controle de seus produtos|
 |_Uma solução ideal permitiria_|Uma visualização das informações, além dos serviços de controle de estoque.|
 
 #### 2.2 Sentença de Posição do Produto
