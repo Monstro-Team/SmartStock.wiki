@@ -2,7 +2,7 @@
 
 Descrever a aplicação
 
-Elaborar Manual de Instalação (Apenas ao final da disciplina)
+Elaborar Manual de Instalação no README
 
 ### Equipe
 
