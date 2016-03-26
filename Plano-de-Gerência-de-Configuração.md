@@ -35,7 +35,7 @@ O código fonte da aplicação está disponível em "GitHub - SmartStock":https:
 
 O repositório está dividido em 2 _branchs_ principais, e diversas _branchs_ auxiliares. Esta representação pode ser visualizada na imagem a seguir:    
 
-![Política de branches do repositório](https://github.com/FSW-FGA/SmartStock/blob/documentation_images/images/branches.png?raw=true)
+![Política de branches do repositório](https://github.com/Monstro-Team/SmartStock/blob/images/images/branches.png?raw=true)
 
 A _branch_ *_master_* é a branch estável, que contém todo o código já finalizado e entregue ao cliente(neste caso, ao professor).
     
