@@ -584,15 +584,15 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Pós-condição:</td>
-    <td>Compra registrada.</td>
+    <td>Quantidade de produtos de uma compra é atualizada.</td>
   </tr>
   <tr>
     <td>Campos:</td>
-    <td>Produto<br>Fornecedor<br>quantidade<br>preço<br></td>
+    <td>Produto<br>Fornecedor<br>quantidade<br></td>
   </tr>
   <tr>
     <td>Fluxo principal:</td>
-    <td>1) Usuário visualiza os campos necessários para compra. <br>2) Usuário seleciona o produto e o fornecedor. <br>3) Usuário preenche os campos de preço e quantidade. <br>4) Usuário confirma nova compra. <br> 5) Caso de uso atualizar estoque é chamado. <br>6) Caso de uso encerrado.</td>
+    <td>1) Usuário visualiza lista de produtos e seleciona o produto a ser vendido. <br>2) Usuário seleciona a compra vinculada aquele produto. <br>3) Usuário preenche a quantidade que será vendida. <br>4) Usuário confirma nova venda. <br> 5) Caso de uso atualizar estoque é chamado. <br>6) Caso de uso encerrado.</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
@@ -600,10 +600,10 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Fluxo exceção:</td>
-    <td>2a) Usuário recebe mensagem que não há produtos ou fornecedores cadastrados. <br> a) Usuário é direcionado a página de cadastro de produto ou fornecedor <br>3a) Usuário não preenche algum dos campos <br> a) Usuário recebe alerta de qual campo não foi preenchido <br> 4a) Usuário cancela a compra. <br> a) Usuário volta ao menu principal. <br></td>
+    <td>2a) Usuário recebe mensagem que não compras daquele produto. <br> a) Caso de uso encerrado. <br>3a) Usuário recebe mensagem que não há produtos restantes daquela compra. <br> a) Caso de uso encerrado. <br> 4a) Usuário cancela a compra. <br> a) Usuário volta ao menu principal. <br></td>
   </tr>
   <tr>
     <td>Validações:</td>
-    <td>Quantidade e preço maiores que zero.</td>
+    <td>Quantidade menor ou igual a quantidade de produtos restantes.</td>
   </tr>
 </table>
