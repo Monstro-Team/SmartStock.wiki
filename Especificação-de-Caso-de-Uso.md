@@ -6,7 +6,8 @@
 |24/03/2016|0.2|Edição do UC001|Gustavo Cavalcante|
 |24/03/2016|0.3|Inclusão do UC002, UC003, UC004|Gustavo Cavalcante|
 |24/03/2016|0.4|Inclusão do UC005, UC006, UC007, UC008|Gustavo Cavalcante|
-|26/03/2016|0.4|Inclusão do UC009|Gustavo Cavalcante|
+|26/03/2016|0.5|Inclusão do UC009|Gustavo Cavalcante|
+|26/03/2016|0.6|Inclusão do UC010|Gustavo Cavalcante|
 
 ----
 
@@ -550,5 +551,59 @@ Template Caso de Uso
   <tr>
     <td>Validações:</td>
     <td></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>UC010 - Realizar compra</b></td>
+  </tr>
+  <tr>
+    <td>Objetivo:</td>
+    <td>Comprar um determinado produto de um fornecedor.</td>
+  </tr>
+  <tr>
+    <td>Requisitos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Atores:</td>
+    <td>Gerente</td>
+  </tr>
+  <tr>
+    <td>Prioridade:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pré-condição:</td>
+    <td>Estar logado na aplicação , ter produtos e fornecedores cadastrados.</td>
+  </tr>
+  <tr>
+    <td>Frequência de uso:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pós-condição:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Campos:</td>
+    <td>Produto<br>Fornecedor<br>quantidade<br>preço<br></td>
+  </tr>
+  <tr>
+    <td>Fluxo principal:</td>
+    <td>1) Usuário visualiza os campos necessários para compra. <br>2) Usuário seleciona o produto e o fornecedor. <br>3) Usuário preenche os campos de preço e quantidade. <br>4) Usuário confirma nova compra. <br> 5) Caso de uso encerrado.</td>
+  </tr>
+  <tr>
+    <td>Fluxo alternativo:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo exceção:</td>
+    <td>2a) Usuário recebe mensagem que não há produtos ou fornecedores cadastrados. <br> a) Usuário é direcionado a página de cadastro de produto ou fornecedor <br>3a) Usuário não preenche algum dos campos <br> a) Usuário recebe alerta de qual campo não foi preenchido <br> 4a) Usuário cancela a compra. <br> a) Usuário volta ao menu principal. <br></td>
+  </tr>
+  <tr>
+    <td>Validações:</td>
+    <td>Quantidade e preço maiores que zero.</td>
   </tr>
 </table>
