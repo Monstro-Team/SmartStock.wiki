@@ -6,6 +6,7 @@
 |24/03/2016|0.2|Edição do UC001|Gustavo Cavalcante|
 |24/03/2016|0.3|Inclusão do UC002, UC003, UC004|Gustavo Cavalcante|
 |24/03/2016|0.4|Inclusão do UC005, UC006, UC007, UC008|Gustavo Cavalcante|
+|26/03/2016|0.4|Inclusão do UC009|Gustavo Cavalcante|
 
 ----
 
@@ -296,7 +297,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Atores:</td>
-    <td>Gerente/td>
+    <td>Gerente</td>
   </tr>
   <tr>
     <td>Prioridade:</td>
@@ -350,7 +351,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Atores:</td>
-    <td>Gerente/td>
+    <td>Gerente</td>
   </tr>
   <tr>
     <td>Prioridade:</td>
@@ -404,7 +405,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Atores:</td>
-    <td>Gerente/td>
+    <td>Gerente</td>
   </tr>
   <tr>
     <td>Prioridade:</td>
@@ -491,6 +492,60 @@ Template Caso de Uso
   <tr>
     <td>Fluxo exceção:</td>
     <td>1a) Usuário recebe mensagem que não há fornecedores cadastrados<br>2a) Usuário recebe mensagem que não há compras vinculadas aquele fornecedor<br></td>
+  </tr>
+  <tr>
+    <td>Validações:</td>
+    <td></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>UC009 - Gerar relatório</b></td>
+  </tr>
+  <tr>
+    <td>Objetivo:</td>
+    <td>Gerar relatório contendo uma lista de produtos com baixa quantidade no estoque.</td>
+  </tr>
+  <tr>
+    <td>Requisitos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Atores:</td>
+    <td>Gerente</td>
+  </tr>
+  <tr>
+    <td>Prioridade:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pré-condição:</td>
+    <td>Estar logado na aplicação e ter produtos cadastrados.</td>
+  </tr>
+  <tr>
+    <td>Frequência de uso:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pós-condição:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Campos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo principal:</td>
+    <td>1) Usuário chama o caso de uso no menu principal. <br>2) Usuário visualiza lista de produtos com baixa quantidade de estoque. <br>3) Caso de uso encerrado</td>
+  </tr>
+  <tr>
+    <td>Fluxo alternativo:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo exceção:</td>
+    <td>2a) Usuário recebe mensagem que não há produtos cadastrados. <br>2b) Usuário recebe mensagem que não há prudutos com baixa quantidade no estoque. <br></td>
   </tr>
   <tr>
     <td>Validações:</td>
