@@ -584,7 +584,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Pós-condição:</td>
-    <td></td>
+    <td>Compra registrada.</td>
   </tr>
   <tr>
     <td>Campos:</td>
@@ -592,7 +592,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Fluxo principal:</td>
-    <td>1) Usuário visualiza os campos necessários para compra. <br>2) Usuário seleciona o produto e o fornecedor. <br>3) Usuário preenche os campos de preço e quantidade. <br>4) Usuário confirma nova compra. <br> 5) Caso de uso encerrado.</td>
+    <td>1) Usuário visualiza os campos necessários para compra. <br>2) Usuário seleciona o produto e o fornecedor. <br>3) Usuário preenche os campos de preço e quantidade. <br>4) Usuário confirma nova compra. <br> 5) Caso de uso atualizar estoque é chamado. <br>6) Caso de uso encerrado.</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
