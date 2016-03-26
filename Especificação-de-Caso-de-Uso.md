@@ -8,6 +8,8 @@
 |24/03/2016|0.4|Inclusão do UC005, UC006, UC007, UC008|Gustavo Cavalcante|
 |26/03/2016|0.5|Inclusão do UC009|Gustavo Cavalcante|
 |26/03/2016|0.6|Inclusão do UC010|Gustavo Cavalcante|
+|26/03/2016|0.7|Inclusão do UC011 e UC012|Gustavo Cavalcante|
+
 
 ----
 
@@ -605,5 +607,113 @@ Template Caso de Uso
   <tr>
     <td>Validações:</td>
     <td>Quantidade menor ou igual a quantidade de produtos restantes.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>UC011 - Visualizar compra</b></td>
+  </tr>
+  <tr>
+    <td>Objetivo:</td>
+    <td>Visualizar histórico de todas as compras realizadas.</td>
+  </tr>
+  <tr>
+    <td>Requisitos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Atores:</td>
+    <td>Gerente</td>
+  </tr>
+  <tr>
+    <td>Prioridade:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pré-condição:</td>
+    <td>Estar logado na aplicação e ter compras registradas.</td>
+  </tr>
+  <tr>
+    <td>Frequência de uso:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pós-condição:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Campos:</td>
+    <td><br></td>
+  </tr>
+  <tr>
+    <td>Fluxo principal:</td>
+    <td>1) Usuário visualiza lista de todas as compras ordenadas pela data. <br>2) Usuário seleciona uma compra. <br>3) Usuário visualiza detalhes da compra. <br>4) Caso de uso encerrado.</td>
+  </tr>
+  <tr>
+    <td>Fluxo alternativo:</td>
+    <td>1a) Usuário seleciona um intervalo de tempo. <br> a) Fluxo principal iniciado. </td>
+  </tr>
+  <tr>
+    <td>Fluxo exceção:</td>
+    <td>1a) Usuário recebe mensagem que não há compras naquele intervalo de tempo.<br></td>
+  </tr>
+  <tr>
+    <td>Validações:</td>
+    <td></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>UC012 - Atualizar estoque</b></td>
+  </tr>
+  <tr>
+    <td>Objetivo:</td>
+    <td>Alterar a quantidade de produtos no estoque.</td>
+  </tr>
+  <tr>
+    <td>Requisitos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Atores:</td>
+    <td>Gerente</td>
+  </tr>
+  <tr>
+    <td>Prioridade:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pré-condição:</td>
+    <td>Realizar compra ou venda.</td>
+  </tr>
+  <tr>
+    <td>Frequência de uso:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pós-condição:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Campos:</td>
+    <td><br></td>
+  </tr>
+  <tr>
+    <td>Fluxo principal:</td>
+    <td>1) Quantidade total de produtos é acrescida ou decrescida no banco de dados.<br>2) Caso de uso encerrado.</td>
+  </tr>
+  <tr>
+    <td>Fluxo alternativo:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo exceção:</td>
+    <td><br></td>
+  </tr>
+  <tr>
+    <td>Validações:</td>
+    <td></td>
   </tr>
 </table>
