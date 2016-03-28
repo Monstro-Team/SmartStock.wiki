@@ -42,6 +42,9 @@ Descrição: Para o preço ser exibido na tela, deverá ter um botão de "Inform
 ##### 2.2.7. Quantidade mínima
 Descrição: Deverá ter um cadastro de quantidade mínima para o sistema avisar o usuário quando a quantidade no estoque ficar abaixo da quantidade.
 
+##### 2.2.8 Status default
+Descrição: O produto quando cadastrado terá seu status default como no estoque.
+
 #### 2.3. Manter Usuário
 ##### 2.3.1. Cadastro do usuário
 Descrição: Todo usuário que for utilizar o SmartStock terá que ser registrado.
