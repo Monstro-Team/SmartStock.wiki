@@ -72,7 +72,7 @@ O sistema será desenvolvido utilizando o padrão MVC, que é um padrão de proj
 
 > **Controller:** No controller é onde temos os métodos públicos que são chamados de actions, cada action é responsável por uma página do sistema. É a controller quem decide qual model usar; quais pedidos fazer para a model; qual combinação de views será usada para exibir os dados retornados pelo model.
 
-### Licenciamento
+### 8 Licenciamento
 
 O _SmartStock_ será desenvolvido sob o uso da licença _GPL 3.0_. Esta é uma licença do tipo recíproca total, onde o código desenvolvido é aberto, e qualquer trabalho derivado de tal código deve também permanecer aberto, sob pena de leis aplicáveis à violação de licenças de software.
 
