@@ -111,7 +111,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Fluxo exceção:</td>
-    <td>2a)Se um dos campos não for preenchido<br>a)Mostrar qual campo não foi preenchido</td>
+    <td>2a)Se um dos campos não for preenchido<br>a)Mostrar qual campo não foi preenchido<br>3a)Se não existir fonecedor do produto<br>b)ir para tela de registro de fornecedor</td>
   </tr>
   <tr>
     <td>Validações:</td>
