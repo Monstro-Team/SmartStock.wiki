@@ -17,17 +17,17 @@ Assim, inicialmente, é apresentada uma descrição das categorias de requisitos
 
 #### 2.1 Facilidade de Uso
 
-O sistema deve ser de fácil utilização para os usuários, de forma que não seja necessário treinamento, e que as funcionalidades possam ser aprendidas em um período de tempo curto de aproximadamente 20 minutos. Para as funçoes mais complexas, dicas devem orientar o usuário durante a navegação.
+O sistema deve ser de fácil utilização para os usuários, de forma que não seja necessário treinamento, e que as funcionalidades possam ser aprendidas em um período de tempo curto de aproximadamente 20 minutos. Para as funçoes mais complexas dicas devem orientar o usuário durante a navegação, ou seja, _tooltips_ podem ser utilizados para orientar o usuário.
 
 #### 2.2 Consistência e Padronização
 
-O sistema seguirá padrões já consolidados no desenvolvimento de aplicações Web, para que desta forma o usuário se sinta familiarizado com a navegação. Com a utilização de padrões e associações ao mundo real o usuário sentirá mais facilidade na utilização da ferramenta.
+O sistema seguirá padrões já consolidados no desenvolvimento de aplicações Web, para que desta forma o usuário se sinta familiarizado com a navegação. Com a utilização de padrões e associações ao mundo real o usuário sentirá mais facilidade na utilização da ferramenta, o que também afetará positivamente seu aprendizado.
 
 ### 3 Confiabilidade
 
 #### 3.1 Disponibilidade
 
-O sistema estará disponível 24h por dia para que os fornecedores possam solicitar o seu cadastro. Durante a realização de um pregão, caso haja uma falha que impossibilite o uso do sistema, ele deverá voltar a operação em no máximo 4h.
+O sistema estará disponível 24h por dia, pois mesmo que a loja esteja fechada, ainda existe o serviço de emergência 24 horas. O serviço 24h a depender do problema que será atendido se faz necessário uma determinada peça, para saber se tal peça existe no estoque será necessário que o sistema esteja disponível.
 
 #### 3.2 Recuperabilidade
 
@@ -41,7 +41,7 @@ O sistema será capaz de atender às requisições em um intervalo de tempo méd
 
 #### 4.2 Capacidade
 
-O sistema suportará o acesso de pelo menos 15 usuários simultaneamente, para que seja possível realizar um pregão com um número satisfatório de fornecedores.
+O sistema suportará o acesso de pelo menos 10 usuários simultaneamente, visto que o escopo de abrangencia do sistema é pequeno, mas deve-se ter em vista a expansão do mesmo.
 
 ### 5 Suportabilidade
 
@@ -61,13 +61,13 @@ O sistema será desenvolvido utilizando a linguagem de programação Java, vers�
 
 #### 6.2 Persistência de Dados
 
-O sistema utilizará o SGBD MySQL, versão 5.5.44, para a persistência de dados
+O sistema utilizará o SGBD MySQL, versão 5.6.28, para a persistência de dados
 
 ### 7 Padrões Aplicáveis
 
-O sistema será desenvolvido utilizando o padrão MVC, que é um padrão de projeto arquitetural onde as classes são divididas em 3 camadas:
+O sistema será desenvolvido utilizando o padrão MVC, que é um padrão de projeto arquitetural voltado para aplicações _Web_ onde as classes são divididas em 3 camadas:
 
-> **Model:** é a camada que representa os seus dados, provendo meios de acesso (leitura e escrita) à esses dados. Tudo que diz respeito à escrita, validação e leitura dos dados está dentro da camada model, não necessariamente dentro do model em si, mas dentro da camada model.
+> **Model:** é a camada que representa os dados, provendo meios de acesso (leitura e escrita) à esses dados. Tudo que diz respeito à escrita, validação e leitura dos dados está dentro da camada model, não necessariamente dentro do model em si, mas dentro da camada model.
 
 > **View:** é na view que o sistema interage com o usuário. Tudo que ele ver (HTML / XML / RSS / CSV) deve ser gerado e exibido através dessa camada. A view, por sua vez, tem como responsabilidade manipular os dados para - e apenas para - exibição; exibir os dados.
 
