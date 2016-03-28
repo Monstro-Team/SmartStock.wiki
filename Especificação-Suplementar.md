@@ -3,9 +3,8 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |17/03/2016|0.1|Criação do documento|Luis Henrique|
-|28/03/2016|0.2|Reformulação da Introdução|Jonathan Rufino|
+|28/03/2016|0.2|Reformulação de alguns tópicos|Jonathan Rufino|
 
-----
 ----
 
 ### 1 Introdução
