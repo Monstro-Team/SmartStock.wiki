@@ -3,14 +3,15 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |17/03/2016|0.1|Criação do documento|Luis Henrique|
+|28/03/2016|0.2|Reformulação da Introdução|Jonathan Rufino|
 
 ----
 ----
 
 ### 1 Introdução
 
-Este documento tem como objetivo apresentar os requisitos não funcionais do sistema _SmartStock_. Como os requisitos não funcionais não são capturados na descrição de caso de uso, mas ainda assim são de extrema importância ao projeto, estes devem ser documentados de alguma forma.
-Desta forma, inicialmente, é apresentada uma descrição das categorias de requisitos suplementates. Em seguida são descritos os requisitos suplementares relativos ao _SmartStock_, também conhecidos como FURPS+. Estes estão divididos em categorias como se segue, em usabilidade, confiabilidade, desempenho, suportabilidade, restrições de design, entre outros.
+Este documento tem como objetivo apresentar os requisitos não funcionais do sistema _SmartStock_. Como os requisitos não funcionais não são capturados na descrição de caso de uso, mas ainda assim são de extrema importância ao projeto, estes devem ser documentados de alguma forma.<br>
+Assim, inicialmente, é apresentada uma descrição das categorias de requisitos suplementates. Em seguida são descritos os requisitos suplementares relativos ao _SmartStock_, também conhecidos como FURPS+. Estes estão divididos em categorias como se segue, em usabilidade, confiabilidade, desempenho, suportabilidade, restrições de design, entre outros.
 
 ### 2 Usabilidade
 
