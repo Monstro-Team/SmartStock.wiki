@@ -16,10 +16,10 @@ Este documento apresenta os principais fatores que levaram ao desenvolvimento do
 #### 1.2 Escopo
 Em qualquer loja que presta serviços ou venda de produtos, é necessário ter um controle de mercadorias, quando esse controle é feito por um _software_ o trabalho de gerenciar as mercadorias fica otimizado. A loja na qual o cliente presta serviço é uma loja relacionada a *chaveiro*, onde o cliente vende peças e chaves.
 
-#### 1.4 Referências
+#### 1.3 Referências
 [1] **Template Visão**. Disponível em: <http://www.wthreex.com/rup/webtmpl/templates/req/rup_vision.htm>
 
-#### 1.5 Visão Geral
+#### 1.4 Visão Geral
 Este documento se apresenta pelas seguintes seções:
 
 * **Introdução**: Fornece uma visão geral do conteúdo do documento.
