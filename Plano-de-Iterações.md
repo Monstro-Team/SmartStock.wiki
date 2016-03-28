@@ -13,7 +13,7 @@ Este documento tem como objetivo descrever o planejamento e as características 
 
 ### 2. Iterações
 
-#### [2.1 Plano de Iteração 1: Iniciação](https://github.com/FSW-FGA/SmartStock/wiki/Plano-de-Itera%C3%A7%C3%A3o:-Inicia%C3%A7%C3%A3o)
+#### [2.1 Plano de Iteração 1: Iniciação](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-Itera%C3%A7%C3%A3o-1:-Inicia%C3%A7%C3%A3o)
 #### 2.2 Plano de Iteração 2: Elaboração
 #### 2.3 Plano de Iteração 3: Construção [1]
 #### 2.4 Plano de Iteração 4: Construção [2]
