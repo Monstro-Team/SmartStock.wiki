@@ -153,7 +153,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Campos:</td>
-    <td>Nome do produto<br>descrição<br>quantidade mínima de estoque<br>localização(gaveta, x, y)</td>
+    <td>Status do produto<br>Nome do produto<br>descrição<br>quantidade mínima de estoque<br>localização(gaveta, x, y)</td>
   </tr>
   <tr>
     <td>Fluxo principal:</td>
