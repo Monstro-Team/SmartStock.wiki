@@ -26,7 +26,7 @@
 |Folha de Estilo|Padrão para estilo de escrita de código.|
 |Repositório|Local para armazenamento de código fonte.|
 |_Branch_|Ramificação a partir de um determinado ponto inicial em comum.|
-|||
+|Logar|Ato de realizar o login, iniciar um sessão de conexão com o sistema feita por uma identificação do usuário.|
 |||
 
 ----
