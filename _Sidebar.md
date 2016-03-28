@@ -11,7 +11,7 @@
 > [* Lista de Itens de Trabalho]()<br>
 > [* Plano de Desenvolvimento de Software]()<br>
 > [:-1: Plano de Medição](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-medi%C3%A7%C3%A3o)<br>
-> [:-1: Regras de Negócio](https://github.com/Monstro-Team/SmartStock/wiki/Regras-de-neg%C3%B3cio)<br>
+> [:+1:  Regras de Negócio](https://github.com/Monstro-Team/SmartStock/wiki/Regras-de-neg%C3%B3cio)<br>
 > [* Contrato de Operações]()<br>
 > :-1: [Plano de Iterações](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-Itera%C3%A7%C3%B5es)
 
