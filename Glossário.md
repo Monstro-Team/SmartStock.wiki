@@ -4,7 +4,7 @@
 |----|------|---------|-------|
 |17/03/2016|0.1|Criação do documento e adição da palavra transponder|Laércio Silva|
 |25/03/2016|0.2|Reformulação do Documento<br>Adição de termos e siglas|Jonathan Rufino|
-|28/03/2016|0.3|Adição FURPS+|Jonathan Rufino|
+|28/03/2016|0.3|Adição FURPS+, GPL|Jonathan Rufino|
 
 ---
 
@@ -16,7 +16,7 @@
 |FGA|Faculdade do Gama|Campus do Gama da Universidade de Brasília|
 |DAO|Data Acess Object|Camada de abstração para manipulação de informações presentes no banco de dados|
 |FURPS+|Functionality, Usability, Reliability, Performance, Supportability|Requisitos não-funcionais de um sistema|
-||||
+|GPL|General Public License|Licença de _software_ do tipo recíproca total, onde o código é aberto e qualquer trabalho derivado deve parmanecer aberto|
 
 ### 2. Termos
 
