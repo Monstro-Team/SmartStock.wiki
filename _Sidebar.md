@@ -8,13 +8,13 @@
 > :-1: [Especificação Suplementar](https://github.com/Monstro-Team/SmartStock/wiki/Especifica%C3%A7%C3%A3o-Suplementar)<br>
 > :-1: [Glossário](https://github.com/Monstro-Team/SmartStock/wiki/Glossário)<br>
 > :-1: [Modelagem de Caso de Uso](https://github.com/Monstro-Team/SmartStock/wiki/Modelagem-de-Caso-de-Uso)<br>
+> [:+1: Especificação de Caso de Uso](https://github.com/Monstro-Team/SmartStock/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)<br>
 > [* Lista de Itens de Trabalho]()<br>
 > [* Plano de Desenvolvimento de Software]()<br>
 > [:-1: Plano de Medição](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-medi%C3%A7%C3%A3o)<br>
 > [:+1:  Regras de Negócio](https://github.com/Monstro-Team/SmartStock/wiki/Regras-de-neg%C3%B3cio)<br>
 > [* Contrato de Operações]()<br>
 > :-1: [Plano de Iterações](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-Itera%C3%A7%C3%B5es)
-
 ### Diagramas
 
 > [!!! Diagrama de Caso de Uso]()<br>
