@@ -2,7 +2,7 @@
 
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
-|17/03/2016|0.1|Criação do documento, adição do UC001 Laércio Silva|
+|17/03/2016|0.1|Criação do documento, adição do UC001 |Laércio Silva|
 |24/03/2016|0.2|Edição do UC001 e a inclusão UC002, UC003, UC004, UC005, UC006, UC007, UC008|Gustavo Cavalcante|
 |26/03/2016|0.5|Inclusão do UC009,UC010,UC011 e UC012 |Gustavo Cavalcante|
 
