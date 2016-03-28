@@ -3,13 +3,8 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |17/03/2016|0.1|Criação do documento, adição do UC001 Laércio Silva|
-|24/03/2016|0.2|Edição do UC001|Gustavo Cavalcante|
-|24/03/2016|0.3|Inclusão do UC002, UC003, UC004|Gustavo Cavalcante|
-|24/03/2016|0.4|Inclusão do UC005, UC006, UC007, UC008|Gustavo Cavalcante|
-|26/03/2016|0.5|Inclusão do UC009|Gustavo Cavalcante|
-|26/03/2016|0.6|Inclusão do UC010|Gustavo Cavalcante|
-|26/03/2016|0.7|Inclusão do UC011 e UC012|Gustavo Cavalcante|
-
+|24/03/2016|0.2|Edição do UC001 e a inclusão UC002, UC003, UC004, UC005, UC006, UC007, UC008|Gustavo Cavalcante|
+|26/03/2016|0.5|Inclusão do UC009,UC010,UC011 e UC012 |Gustavo Cavalcante|
 
 ----
 
