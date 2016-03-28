@@ -315,7 +315,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Campos:</td>
-    <td>Cpf ou Cnpj<br>Nome do fornecedor<br>descrição</td>
+    <td>Nome da empresa<br> Nome do vendedor<br> Telefone do vendedor</td>
   </tr>
   <tr>
     <td>Fluxo principal:</td>
