@@ -6,8 +6,8 @@
 |24/03/2016|0.2|Edição do UC001 e a inclusão UC002, UC003, UC004, UC005, UC006, UC007, UC008|Gustavo Cavalcante|
 |26/03/2016|0.3|Inclusão do UC009,UC010,UC011 e UC012 |Gustavo Cavalcante|
 |27/03/2016|0.4|Edição UC001, UC002, UC005 |Laércio Silva|
-|27/03/2016|0.5|Corrigindo inconsistências |Gustavo Cavalcante|
-|27/03/2016|0.6|Inclusão do UC013 |Gustavo Cavalcante|
+|01/04/2016|0.5|Corrigindo inconsistências |Gustavo Cavalcante|
+|01/04/2016|0.6|Inclusão do UC013 |Gustavo Cavalcante|
 
 ----
 
