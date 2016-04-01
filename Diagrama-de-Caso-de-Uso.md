@@ -1,0 +1,1 @@
+![](https://github.com/Monstro-Team/SmartStock/blob/images/images/diagrama_caso_de_uso.png?raw=true)
