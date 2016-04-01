@@ -7,7 +7,7 @@
 |26/03/2016|0.3|Inclusão do UC009,UC010,UC011 e UC012 |Gustavo Cavalcante|
 |27/03/2016|0.4|Edição UC001, UC002, UC005 |Laércio Silva|
 |27/03/2016|0.5|Corrigindo inconsistências |Gustavo Cavalcante|
-|27/03/2016|0.6|inclusão do UC013 |Gustavo Cavalcante|
+|27/03/2016|0.6|Inclusão do UC013 |Gustavo Cavalcante|
 
 ----
 
@@ -588,7 +588,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Campos:</td>
-    <td>Produto<br>Fornecedor<br>quantidade<br></td>
+    <td>Produto<br>Fornecedor<br>Quantidade<br>Preço<br></td>
   </tr>
   <tr>
     <td>Fluxo principal:</td>
