@@ -331,7 +331,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Validações:</td>
-    <td>Nome do fornecedor não nulo, cpf ou cnpj valido</td>
+    <td>Nome da empresa, nome do vendedor e telefone do vendedor não nulos.</td>
   </tr>
 </table>
 
@@ -357,7 +357,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Pré-condição:</td>
-    <td>Estar logado na aplicação e possui fornecedores registrados.</td>
+    <td>Estar logado na aplicação e possuir fornecedores registrados.</td>
   </tr>
   <tr>
     <td>Frequência de uso:</td>
@@ -369,7 +369,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Campos:</td>
-    <td>Cpf ou Cnpj<br>Nome do fornecedor<br>descrição</td>
+    <td>Nome da empresa<br> Nome do vendedor<br> Telefone do vendedor</td>
   </tr>
   <tr>
     <td>Fluxo principal:</td>
@@ -385,13 +385,13 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Validações:</td>
-    <td>Nome do fornecedor não nulo, cpf ou cnpj valido</td>
+    <td>Nome da empresa, nome do vendedor e telefone do vendedor não nulos.</td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td colspan="2"><b>UC007 - Deletarfornecedor</b></td>
+    <td colspan="2"><b>UC007 - Deletar fornecedor</b></td>
   </tr>
   <tr>
     <td>Objetivo:</td>
@@ -411,7 +411,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Pré-condição:</td>
-    <td>Estar logado na aplicação e possui fornecedores registrados.</td>
+    <td>Estar logado na aplicação e possuir fornecedores registrados.</td>
   </tr>
   <tr>
     <td>Frequência de uso:</td>
