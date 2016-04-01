@@ -6,6 +6,7 @@
 |24/03/2016|0.2|Edição do UC001 e a inclusão UC002, UC003, UC004, UC005, UC006, UC007, UC008|Gustavo Cavalcante|
 |26/03/2016|0.3|Inclusão do UC009,UC010,UC011 e UC012 |Gustavo Cavalcante|
 |27/03/2016|0.4|Edição UC001, UC002, UC005 |Laércio Silva|
+|27/03/2016|0.4|Corrigindo inconsistências |Gustavo Cavalcante|
 ----
 
 Template Caso de Uso
@@ -581,7 +582,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Pós-condição:</td>
-    <td>Quantidade de produtos de uma compra é atualizada.</td>
+    <td></td>
   </tr>
   <tr>
     <td>Campos:</td>
@@ -589,7 +590,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Fluxo principal:</td>
-    <td>1) Usuário visualiza lista de produtos e seleciona o produto a ser vendido. <br>2) Usuário seleciona a compra vinculada aquele produto. <br>3) Usuário preenche a quantidade que será vendida. <br>4) Usuário confirma nova venda. <br> 5) Caso de uso atualizar estoque é chamado. <br>6) Caso de uso encerrado.</td>
+    <td>1) Usuário seleciona o produto que será comprado. <br> 2) Usuário seleciona o fornecedor daquela compra. <br>3) Usuário preenche a quantidade que será comprada. <br>4) Usuário preenche o preço da compra. <br>5) Usuário confirma nova compra. <br> 6) Caso de uso atualizar estoque é chamado. <br>7) Caso de uso encerrado.</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
@@ -597,11 +598,11 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Fluxo exceção:</td>
-    <td>2a) Usuário recebe mensagem que não compras daquele produto. <br> a) Caso de uso encerrado. <br>3a) Usuário recebe mensagem que não há produtos restantes daquela compra. <br> a) Caso de uso encerrado. <br> 4a) Usuário cancela a compra. <br> a) Usuário volta ao menu principal. <br></td>
+    <td>1a) Usuário recebe mensagem que não há produtos cadastrados. <br> a) Usuário é redirecionado ao cadastro de produtos. <br> b) Caso de uso encerrado. <br>3a) Usuário não preenche campo de quantidade.  <br> a) Usuario é informado que não preencheu o campo. <br> 4a) Usuário não preenche campo de preço  <br> a) Usuario é informado que não preencheu o campo. <br> 5a) Usuário cancela a compra. <br> a) Usuário volta ao menu principal. <br></td>
   </tr>
   <tr>
     <td>Validações:</td>
-    <td>Quantidade menor ou igual a quantidade de produtos restantes.</td>
+    <td>Produto não nulo, quantidade e preço maior que zero.</td>
   </tr>
 </table>
 
