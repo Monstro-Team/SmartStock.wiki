@@ -6,7 +6,9 @@
 |24/03/2016|0.2|Edição do UC001 e a inclusão UC002, UC003, UC004, UC005, UC006, UC007, UC008|Gustavo Cavalcante|
 |26/03/2016|0.3|Inclusão do UC009,UC010,UC011 e UC012 |Gustavo Cavalcante|
 |27/03/2016|0.4|Edição UC001, UC002, UC005 |Laércio Silva|
-|27/03/2016|0.4|Corrigindo inconsistências |Gustavo Cavalcante|
+|27/03/2016|0.5|Corrigindo inconsistências |Gustavo Cavalcante|
+|27/03/2016|0.6|inclusão do UC013 |Gustavo Cavalcante|
+
 ----
 
 Template Caso de Uso
@@ -711,5 +713,59 @@ Template Caso de Uso
   <tr>
     <td>Validações:</td>
     <td></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="2"><b>UC013 - Realizar venda</b></td>
+  </tr>
+  <tr>
+    <td>Objetivo:</td>
+    <td>Vender um determinado produto de um fornecedor.</td>
+  </tr>
+  <tr>
+    <td>Requisitos:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Atores:</td>
+    <td>Gerente</td>
+  </tr>
+  <tr>
+    <td>Prioridade:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pré-condição:</td>
+    <td>Estar logado na aplicação , possuir compras cadastradas.</td>
+  </tr>
+  <tr>
+    <td>Frequência de uso:</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>Pós-condição:</td>
+    <td>Quantidade de produtos no estoque é atualizada.</td>
+  </tr>
+  <tr>
+    <td>Campos:</td>
+    <td>quantidade</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal:</td>
+    <td>1) Usuário visualiza lista de produtos e seleciona o produto a ser vendido. <br>2) Usuário seleciona a compra vinculada aquele produto. <br>3) Usuário preenche a quantidade que será vendida. <br>4) Usuário confirma nova venda. <br> 5) Caso de uso atualizar estoque é chamado. <br>6) Caso de uso encerrado.</td>
+  </tr>
+  <tr>
+    <td>Fluxo alternativo:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo exceção:</td>
+    <td>2a) Usuário recebe mensagem que não compras daquele produto. <br> a) Caso de uso encerrado. <br>3a) Usuário recebe mensagem que não há produtos restantes daquela compra. <br> a) Caso de uso encerrado. <br> 4a) Usuário cancela a compra. <br> a) Usuário volta ao menu principal. <br></td>
+  </tr>
+  <tr>
+    <td>Validações:</td>
+    <td>Quantidade menor ou igual a quantidade de produtos restantes.</td>
   </tr>
 </table>
