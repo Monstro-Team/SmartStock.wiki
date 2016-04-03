@@ -3,6 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |17/03/2016|0.1|Criação do documento|Luis Henrique|
+|03/04/2016|0.2|Adicionado imagem do diagrama arquitetural|Luis Henrique|
 
 ----
 
@@ -50,4 +51,4 @@ A camada DAO é onde estão os componentes que realiza a comunicação entre os 
 A camada Banco de dados é onde estão os dados armazenados no banco. Este pacote está ligado a um pacote chamado de Banco de dados.
 
 #### 2.3 Modelo arquitetural
-![1. Imagem Arquitetural](https://github.com/Monstro-Team/SmartStock/blob/images/images/diagrama_caso_de_uso.png?raw=true)
+![1. Imagem Arquitetural](https://github.com/Monstro-Team/SmartStock/blob/images/images/Diagrama%20Arquitetural.png?raw=true)
