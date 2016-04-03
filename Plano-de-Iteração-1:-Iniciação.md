@@ -54,9 +54,9 @@ Os seguintes artefatos serão finalizados e entregues para avaliação ao fim da
 
 ### 4. Casos de Uso
 
-* UC-001: Cadastrar Produto<br>
-* UC-002: Editar Produto<br>
-* UC-003: Deletar Produto<br>
-* UC-004: Visualizar Produto<br>
+* [UC-001: Cadastrar Produto](https://github.com/Monstro-Team/SmartStock/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#1-descri%C3%A7%C3%A3o-de-caso-de-uso)<br>
+* [UC-002: Editar Produto](https://github.com/Monstro-Team/SmartStock/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#1-descri%C3%A7%C3%A3o-de-caso-de-uso)<br>
+* [UC-003: Deletar Produto](https://github.com/Monstro-Team/SmartStock/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#1-descri%C3%A7%C3%A3o-de-caso-de-uso)<br>
+* [UC-004: Visualizar Produto](https://github.com/Monstro-Team/SmartStock/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#1-descri%C3%A7%C3%A3o-de-caso-de-uso)<br>
 
 ----
