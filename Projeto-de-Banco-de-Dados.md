@@ -13,7 +13,7 @@
 Modelagem e implementação do banco de dados para o SmartStock, para melhor visualização e entendimento sobre o mesmo.
 
 ### Modelo Entidade Relacionamento
-![1. Imagem MER ](https://raw.githubusercontent.com/Monstro-Team/SmartStock/images/images/database.png)
+![1. Imagem MER ](https://github.com/Monstro-Team/SmartStock/blob/images/images/database2.png?raw=true)
 
 ### Dicionário de Dados
 
@@ -104,7 +104,6 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 |nameProvider|VARCHAR|Nome da empresa|Não nulo|
 |nameSalesman|VARCHAR|Nome do vendedor|Não nulo|
 |telephoneSalesman|VARCHAR|Telefone do vendedor|formato: (xx)xxxx-xxxx|
-
 
 
 
