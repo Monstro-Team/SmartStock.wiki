@@ -8,6 +8,7 @@
 |27/03/2016|0.4|Edição UC001, UC002, UC005 |Laércio Silva|
 |01/04/2016|0.5|Corrigindo inconsistências |Gustavo Cavalcante|
 |01/04/2016|0.6|Inclusão do UC013 |Gustavo Cavalcante|
+|03/04/2016|0.7|Edição dos casos de uso UC001 e UC013|Gustavo Cavalcante|
 
 ----
 
@@ -46,7 +47,7 @@
   </tr>
   <tr>
     <td>Campos:</td>
-    <td>Nome do produto<br>descrição<br>quantidade mínima de estoque<br>localização(gaveta, x, y)</td>
+    <td>Nome do produto<br>descrição<br>quantidade mínima de estoque<br>localização(gaveta, x, y)<br>tipo do produto<br>descrição do produto<br>Marca do carro<br>Modelo do carro</td>
   </tr>
   <tr>
     <td>Fluxo principal:</td>
@@ -62,7 +63,7 @@
   </tr>
   <tr>
     <td>Validações:</td>
-    <td>Nome do produto não nulo, quantidade mínima maior que zero, localização não nula.</td>
+    <td>Nome do produto não nulo, quantidade mínima maior que zero, localização não nula, modelo e marca do carro não nulo caso produto for peça.</td>
   </tr>
 </table>
 
@@ -532,7 +533,7 @@
   </tr>
   <tr>
     <td>Campos:</td>
-    <td>Produto<br>Fornecedor<br>Quantidade<br>Preço<br></td>
+    <td>Produto<br>Fornecedor<br>Quantidade<br>Preço<br>Marca<br>Numero de série<br></td>
   </tr>
   <tr>
     <td>Fluxo principal:</td>
@@ -548,7 +549,7 @@
   </tr>
   <tr>
     <td>Validações:</td>
-    <td>Produto não nulo, quantidade e preço maior que zero.</td>
+    <td>Produto não nulo, quantidade e preço maior que zero, marca não nula.</td>
   </tr>
 </table>
 
@@ -662,11 +663,11 @@
 
 <table>
   <tr>
-    <td colspan="2"><b>UC013 - Realizar venda</b></td>
+    <td colspan="2"><b>UC013 - Realizar transação</b></td>
   </tr>
   <tr>
     <td>Objetivo:</td>
-    <td>Vender um determinado produto de um fornecedor.</td>
+    <td>Realizar transação de um determinado produto de um fornecedor.</td>
   </tr>
   <tr>
     <td>Requisitos:</td>
@@ -694,11 +695,11 @@
   </tr>
   <tr>
     <td>Campos:</td>
-    <td>quantidade</td>
+    <td>produto<br>fornecedor<br>quantidade<br>tipo de transação<br>preço<br></td>
   </tr>
   <tr>
     <td>Fluxo principal:</td>
-    <td>1) Usuário visualiza lista de produtos e seleciona o produto a ser vendido. <br>2) Usuário seleciona a compra vinculada aquele produto. <br>3) Usuário preenche a quantidade que será vendida. <br>4) Usuário confirma nova venda. <br> 5) Caso de uso atualizar estoque é chamado. <br>6) Caso de uso encerrado.</td>
+    <td>1) Usuário visualiza lista de produtos e seleciona o produto a ser negociado. <br>2) Usuário seleciona a compra vinculada aquele produto. <br>3) Usuário preenche a quantidade que será negociada. <br>4) Usuário seleciona o tipo da transação. <br>5) Usuário confirma nova transação. <br> 6) Caso de uso atualizar estoque é chamado. <br>7) Caso de uso encerrado.</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
@@ -706,10 +707,10 @@
   </tr>
   <tr>
     <td>Fluxo exceção:</td>
-    <td>2a) Usuário recebe mensagem que não compras daquele produto. <br> a) Caso de uso encerrado. <br>3a) Usuário recebe mensagem que não há produtos restantes daquela compra. <br> a) Caso de uso encerrado. <br> 4a) Usuário cancela a compra. <br> a) Usuário volta ao menu principal. <br></td>
+    <td>2a) Usuário recebe mensagem que não compras daquele produto. <br> a) Caso de uso encerrado. <br>3a) Usuário recebe mensagem que não há produtos restantes daquela compra. <br> a) Caso de uso encerrado. <br> 5a) Usuário cancela a compra. <br> a) Usuário volta ao menu principal. <br></td>
   </tr>
   <tr>
     <td>Validações:</td>
-    <td>Quantidade menor ou igual a quantidade de produtos restantes.</td>
+    <td>Quantidade menor ou igual a quantidade de produtos restantes, tipo de transação não nulo.</td>
   </tr>
 </table>
