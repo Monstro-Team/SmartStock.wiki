@@ -1,9 +1,11 @@
 ### Histórico de Atualização
 | Data | Versão | Descrição | Responsável |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
-| 03/10/2015 | 1.0 | Criação do Documento | Gustavo Cavalcante |
-| 03/10/2015 | 1.1 | Elaboração do Documento| Gustavo Cavalcante |
-| 03/10/2015 | 1.2 | Inclusão de tabelas no dicionário de dados | Gustavo Cavalcante |
+| 03/04/2016 | 1.0 | Criação do Documento | Gustavo Cavalcante |
+| 03/04/2016 | 1.1 | Elaboração do Documento| Gustavo Cavalcante |
+| 03/04/2016 | 1.2 | Inclusão de tabelas no dicionário de dados | Gustavo Cavalcante |
+| 03/04/2016 | 1.3 | Corrigindo formatação | Gustavo Cavalcante |
+
 
 Modelagem e implementação do banco de dados para o SmartStock, para melhor visualização e entendimento sobre o mesmo.
 
@@ -12,7 +14,7 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 
 ### Dicionário de Dados
 
-## Entidade: Product
+#### Entidade: Product
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
@@ -24,21 +26,21 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 |quantityStock|INT|Descreve a quantidade no estoque do produto|Valor default = 0|
 |location|VARCHAR|Informa a localização do produto no estoque|Formato: numerodagaveta/cordenadax/cordenaday|
 
-## Entidade: ProductType
+#### Entidade: ProductType
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
 |idProductType|INT|Chave primaria|Não nulo|
 |descriptionProdyctType|VARCHAR|Informa o nome do tipo de produto|Não nulo|
 
-## Entidade: Brand
+#### Entidade: Brand
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
 |idBrand|INT|Chave primaria|Não nulo|
 |descriptionBrand|VARCHAR|Informa o nome da marca|Não nulo|
 
-## Entidade: Sale
+#### Entidade: Sale
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
@@ -48,7 +50,7 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 |priceSale|FLOAT|Preço total da venda|Não nulo|
 |dateSale|DATE|Data da venda|formato: 'yyyy-mm-dd hh:mm:ss'|
 
-## Entidade: Purchase
+#### Entidade: Purchase
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
@@ -61,7 +63,7 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 |quantitiesLeft|INT|Quantidade restante em estoque referente a esta compra|Não nulo|
 |datePurchase|DATE|Data da compra|formato: 'yyyy-mm-dd hh:mm:ss'|
 
-## Entidade: User
+#### Entidade: User
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
@@ -70,14 +72,14 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 |nameUser|VARCHAR|Nome de usuário|Não nulo|
 |TypeUser_idType|INT|Chave estrangeira da tabela TypeUser|Não nulo|
 
-## Entidade: TypeUser
+#### Entidade: TypeUser
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
 |idType|INT|Chave primária|Não nulo|
 |descriptionTypeUser|VARCHAR|Informa qual tipo de usuário|Não nulo|
 
-## Entidade: Provider
+#### Entidade: Provider
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
