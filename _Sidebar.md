@@ -20,7 +20,7 @@
 
 > :100: [Diagrama de Caso de Uso](https://github.com/Monstro-Team/SmartStock/wiki/Modelo-de-Caso-de-Uso)<br>
 > [* Diagrama de Sequência]()<br>
-> [!!! Modelo de Domínio]()<br>
+> :100: [Modelo de Domínio](https://github.com/Monstro-Team/SmartStock/wiki/Modelo-de-Dom%C3%ADnio)<br>
 > [* Deployment Diagram]()<br>
 > :+1: [Diagrama Arquitetural](https://github.com/Monstro-Team/SmartStock/wiki/Diagrama-Arquitetural)
 
