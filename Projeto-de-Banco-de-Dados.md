@@ -6,7 +6,7 @@
 | 03/04/2016 | 1.2 | Inclusão de tabelas no dicionário de dados | Gustavo Cavalcante |
 | 03/04/2016 | 1.3 | Corrigindo formatação | Gustavo Cavalcante |
 | 03/04/2016 | 1.4 | Alterando tabelas | Gustavo Cavalcante |
-| 03/04/2016 | 1.4 | Acionando imagem do MER | Gustavo Cavalcante |
+| 03/04/2016 | 1.5 | Acionando imagem do MER | Gustavo Cavalcante |
 
 
 Modelagem e implementação do banco de dados para o SmartStock, para melhor visualização e entendimento sobre o mesmo.
@@ -20,7 +20,7 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
-|idProduct|INT|Chave primaria|Não nulo|
+|idProduct|INT|Chave primária|Não nulo|
 |nameProduct|VARCHAR|especifica o nome do produto|Não nulo|
 |ProductType_idProduct|INT|Chave estrangeira da tabela ProductType|Não nulo|
 |minimumQuantity|INT|Quantidade mínima que o estoque deverá ter do produto|Não nulo|
@@ -35,21 +35,21 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
-|idProductType|INT|Chave primaria|Não nulo|
+|idProductType|INT|Chave primária|Não nulo|
 |descriptionProdyctType|VARCHAR|Informa o nome do tipo de produto|Não nulo|
 
 #### Entidade: Brand
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
-|idBrand|INT|Chave primaria|Não nulo|
+|idBrand|INT|Chave primária|Não nulo|
 |descriptionBrand|VARCHAR|Informa o nome da marca|Não nulo|
 
 #### Entidade: Transaction
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
-|idTransaction|INT|Chave primaria|Não nulo|
+|idTransaction|INT|Chave primária|Não nulo|
 |Product_idProduct|INT|Chave estrangeira da tabela Product|Não nulo|
 |quantityTransaction|INT|Quantidades de produtos negociados|Não nulo|
 |priceTransaction|FLOAT|Preço total da venda|Não nulo para venda|
@@ -60,7 +60,7 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
-|idTransactionType|INT|Chave primaria|Não nulo|
+|idTransactionType|INT|Chave primária|Não nulo|
 |descriptionTransaction|VARCHAR|Descricao do tipo da transação|Não nulo|
 
 #### Entidade: Purchase
@@ -83,7 +83,7 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
-|username|VARCHAR|Chave primaria|Não nulo|
+|username|VARCHAR|Chave primária|Não nulo|
 |password|VARCHAR|Senha referente ao usuario|Não nulo|
 |nameUser|VARCHAR|Nome de usuário|Não nulo|
 |TypeUser_idType|INT|Chave estrangeira da tabela TypeUser|Não nulo|
