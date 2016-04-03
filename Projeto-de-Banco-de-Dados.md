@@ -6,6 +6,7 @@
 | 03/04/2016 | 1.2 | Inclusão de tabelas no dicionário de dados | Gustavo Cavalcante |
 | 03/04/2016 | 1.3 | Corrigindo formatação | Gustavo Cavalcante |
 | 03/04/2016 | 1.4 | Alterando tabelas | Gustavo Cavalcante |
+| 03/04/2016 | 1.4 | Acionando imagem do MER | Gustavo Cavalcante |
 
 
 Modelagem e implementação do banco de dados para o SmartStock, para melhor visualização e entendimento sobre o mesmo.
