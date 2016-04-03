@@ -45,6 +45,12 @@ Descrição: Deverá ter um cadastro de quantidade mínima para o sistema avisar
 ##### 2.2.8 Status default
 Descrição: O produto quando cadastrado terá seu status default como no estoque.
 
+##### 2.2.9 O nome do produto pode ter até 50 caracteres
+Descrição: O nome do produto pode ser registrado ou editado com até 50 caracteres.
+
+##### 2.2.10 A descrição do produto pode ter até 200 caracteres
+Descrição: A descrição do produto pode ser registrada ou edidata com até 200 caracteres.
+O nome do produto pode ser registrado ou editado com até 50 caracteres.
 #### 2.3. Manter Usuário
 ##### 2.3.1. Cadastro do usuário
 Descrição: Todo usuário que for utilizar o SmartStock terá que ser registrado.
@@ -60,6 +66,9 @@ Descrição: Apenas o gerente poderá alterar um novo funcionário.
 
 ##### 2.3.5. Restrição da exclusão do usuário
 Descrição: O usuário não poderá ser excluido do sistema.
+
+##### 2.3.6. Os nomes não passam de 60 caracteres
+Descrição: O usuário poderá cadastrar e editar nomes com até 60 caracteres.
 
 #### 2.4. Gerar Relatório
 ##### 2.4.1. O sistema deve gerar relatório para a compra de novo produtos para o estoque
