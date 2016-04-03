@@ -32,9 +32,6 @@
 > :100: [Plano de Gerenciamento de Configuração](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o)<br>
 > :100: [Projeto de Banco de Dados](https://github.com/Monstro-Team/SmartStock/wiki/Projeto-de-Banco-de-Dados)
 
-### Relato do contato com os padrões de projeto
-> [* Experiência com Padrões de Projeto GRASP e GoF]()
-
 ----
 
 ###### Legenda
