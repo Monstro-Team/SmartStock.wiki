@@ -64,3 +64,5 @@ Descrição: O usuário não poderá ser excluido do sistema.
 #### 2.4. Gerar Relatório
 ##### 2.4.1. O sistema deve gerar relatório para a compra de novo produtos para o estoque
 Descrição: O sistema deve gerar um relatório dos produtos que faltam ou tem a quantidade abaixo da quantidade mínima e seu histórico de preços.
+
+----
