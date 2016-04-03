@@ -3,6 +3,7 @@
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | 03/10/2015 | 1.0 | Criação do Documento | Gustavo Cavalcante |
 | 03/10/2015 | 1.1 | Elaboração do Documento| Gustavo Cavalcante |
+| 03/10/2015 | 1.2 | Inclusão de tabelas no dicionário de dados | Gustavo Cavalcante |
 
 Modelagem e implementação do banco de dados para o SmartStock, para melhor visualização e entendimento sobre o mesmo.
 
@@ -11,7 +12,7 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 
 ### Dicionário de Dados
 
-Entidade: Product
+## Entidade: Product
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
@@ -22,5 +23,71 @@ Entidade: Product
 |Brand_idBrand|INT|Chave estrangeira da tabela Brand|Não nulo|
 |quantityStock|INT|Descreve a quantidade no estoque do produto|Valor default = 0|
 |location|VARCHAR|Informa a localização do produto no estoque|Formato: numerodagaveta/cordenadax/cordenaday|
+
+## Entidade: ProductType
+
+|Atributo|Tipo|Descrição|Observação|
+|----|------|---------|-------|
+|idProductType|INT|Chave primaria|Não nulo|
+|descriptionProdyctType|VARCHAR|Informa o nome do tipo de produto|Não nulo|
+
+## Entidade: Brand
+
+|Atributo|Tipo|Descrição|Observação|
+|----|------|---------|-------|
+|idBrand|INT|Chave primaria|Não nulo|
+|descriptionBrand|VARCHAR|Informa o nome da marca|Não nulo|
+
+## Entidade: Sale
+
+|Atributo|Tipo|Descrição|Observação|
+|----|------|---------|-------|
+|idSale|INT|Chave primaria|Não nulo|
+|Product_idProduct|INT|Chave estrangeira da tabela Product|Não nulo|
+|quantitySale|INT|Quantidades de produtos vendidos|Não nulo|
+|priceSale|FLOAT|Preço total da venda|Não nulo|
+|dateSale|DATE|Data da venda|formato: 'yyyy-mm-dd hh:mm:ss'|
+
+## Entidade: Purchase
+
+|Atributo|Tipo|Descrição|Observação|
+|----|------|---------|-------|
+|Provider_idProvider|INT|Chave primária da tabela Provider|Não nulo|
+|Product_idProduct|INT|Chave estrangeira da tabela Product|Não nulo|
+|idPurchase|INT|Chave primária|Não nulo|
+|User_username|VARCHAR|chave primária da tabela User|Não nulo|
+|pricePurchase|FLOAT|Preço total da compra|Não nulo|
+|quantityPurchase|INT|Quantidade comprada|Não nulo|
+|quantitiesLeft|INT|Quantidade restante em estoque referente a esta compra|Não nulo|
+|datePurchase|DATE|Data da compra|formato: 'yyyy-mm-dd hh:mm:ss'|
+
+## Entidade: User
+
+|Atributo|Tipo|Descrição|Observação|
+|----|------|---------|-------|
+|username|VARCHAR|Chave primaria|Não nulo|
+|password|VARCHAR|Senha referente ao usuario|Não nulo|
+|nameUser|VARCHAR|Nome de usuário|Não nulo|
+|TypeUser_idType|INT|Chave estrangeira da tabela TypeUser|Não nulo|
+
+## Entidade: TypeUser
+
+|Atributo|Tipo|Descrição|Observação|
+|----|------|---------|-------|
+|idType|INT|Chave primária|Não nulo|
+|descriptionTypeUser|VARCHAR|Informa qual tipo de usuário|Não nulo|
+
+## Entidade: Provider
+
+|Atributo|Tipo|Descrição|Observação|
+|----|------|---------|-------|
+|idProvider|INT|Chave primária|Não nulo|
+|nameProvider|VARCHAR|Nome da empresa|Não nulo|
+|nameSalesman|VARCHAR|Nome do vendedor|Não nulo|
+|telephoneSalesman|VARCHAR|Telefone do vendedor|formato: (xx)xxxx-xxxx|
+
+
+
+
 
 
