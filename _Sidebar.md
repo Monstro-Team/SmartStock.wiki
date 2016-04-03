@@ -17,7 +17,7 @@
 > :-1: [Plano de Iterações](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-Itera%C3%A7%C3%B5es)
 ### Diagramas
 
-> :+1: [Diagrama de Caso de Uso](https://github.com/Monstro-Team/SmartStock/wiki/Modelo-de-Caso-de-Uso)<br>
+> :100: [Diagrama de Caso de Uso](https://github.com/Monstro-Team/SmartStock/wiki/Modelo-de-Caso-de-Uso)<br>
 > [* Diagrama de Sequência]()<br>
 > [!!! Modelo de Domínio]()<br>
 > [* Deployment Diagram]()<br>
