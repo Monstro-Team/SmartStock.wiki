@@ -29,7 +29,7 @@
 > [!!! Diagrama de Classe]()<br>
 > :100: [Folha de Estilo](https://github.com/Monstro-Team/SmartStock/wiki/Folha-de-Estilo)<br>
 > :100: [Plano de Gerenciamento de Configuração](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o)<br>
-> [!!! Projeto de Banco de Dados]()
+> :+1: [Projeto de Banco de Dados](https://github.com/Monstro-Team/SmartStock/wiki/Projeto-de-Banco-de-Dados)
 
 ### Relato do contato com os padrões de projeto
 > [* Experiência com Padrões de Projeto GRASP e GoF]()
