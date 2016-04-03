@@ -7,6 +7,7 @@
 | 03/04/2016 | 1.3 | Corrigindo formatação | Gustavo Cavalcante |
 | 03/04/2016 | 1.4 | Alterando tabelas | Gustavo Cavalcante |
 | 03/04/2016 | 1.5 | Acionando imagem do MER | Gustavo Cavalcante |
+| 03/04/2016 | 1.6 | Modificando nome da tabela Purchase | Gustavo Cavalcante |
 
 
 Modelagem e implementação do banco de dados para o SmartStock, para melhor visualização e entendimento sobre o mesmo.
@@ -63,21 +64,21 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 |idTransactionType|INT|Chave primária|Não nulo|
 |descriptionTransaction|VARCHAR|Descricao do tipo da transação|Não nulo|
 
-#### Entidade: Purchase
+#### Entidade: Register
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
 |Provider_idProvider|INT|Chave primária da tabela Provider|Não nulo|
 |Product_idProduct|INT|Chave estrangeira da tabela Product|Não nulo|
-|idPurchase|INT|Chave primária|Não nulo|
+|idRegister|INT|Chave primária|Não nulo|
 |User_username|VARCHAR|chave primária da tabela User|Não nulo|
-|pricePurchase|FLOAT|Preço total da compra|Não nulo|
-|quantityPurchase|INT|Quantidade comprada|Não nulo|
-|quantitiesLeft|INT|Quantidade restante em estoque referente a esta compra|Não nulo|
-|datePurchase|DATE|Data da compra|formato: 'yyyy-mm-dd hh:mm:ss'|
+|priceRegister|FLOAT|Preço total da registro|Não nulo|
+|quantityRegister|INT|Quantidade registrada|Não nulo|
+|quantitiesLeft|INT|Quantidade restante em estoque referente a este registro|Não nulo|
+|dateRegister|DATE|Data do registro|formato: 'yyyy-mm-dd hh:mm:ss'|
 |Brand_idBrand|INT|Chave estrangeira da tabela Brand|Não nulo|
 |numberKey|INT|Numero de serie de uma chave|Somente para produto tipo chave|
-|tracker|VARCHAR|Código de rastreio por produto comprado na internet|Pode ser nulo|
+|tracker|VARCHAR|Código de rastreio do produto vindo da internet|Pode ser nulo|
 
 #### Entidade: User
 
