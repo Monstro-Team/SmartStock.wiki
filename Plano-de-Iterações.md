@@ -4,6 +4,7 @@
 |----|------|---------|-------|
 |14/03/2016|0.1|Criação do documento|Jonathan Rufino|
 |20/03/2016|0.2|Adição do Objetivo, Plano de Iteração: Iniciação|Jonathan Rufino|
+|25/03/2016|0.2|Definição dos Caso de Uso|Jonathan Rufino|
 
 ----
 
