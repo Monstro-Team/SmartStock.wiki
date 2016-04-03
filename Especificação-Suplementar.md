@@ -7,12 +7,12 @@
 
 ----
 
-### 1 Introdução
+### 1. Introdução
 
 Este documento tem como objetivo apresentar os requisitos não funcionais do sistema _SmartStock_. Como os requisitos não funcionais não são capturados na descrição de caso de uso, mas ainda assim são de extrema importância ao projeto, estes devem ser documentados de alguma forma.<br>
 Assim, inicialmente, é apresentada uma descrição das categorias de requisitos suplementates. Em seguida são descritos os requisitos suplementares relativos ao _SmartStock_, também conhecidos como FURPS+. Estes estão divididos em categorias como se segue, em usabilidade, confiabilidade, desempenho, suportabilidade, restrições de design, entre outros.
 
-### 2 Usabilidade
+### 2. Usabilidade
 
 #### 2.1 Facilidade de Uso
 
@@ -22,7 +22,7 @@ O sistema deve ser de fácil utilização para os usuários, de forma que não s
 
 O sistema seguirá padrões já consolidados no desenvolvimento de aplicações Web, para que desta forma o usuário se sinta familiarizado com a navegação. Com a utilização de padrões e associações ao mundo real o usuário sentirá mais facilidade na utilização da ferramenta, o que também afetará positivamente seu aprendizado.
 
-### 3 Confiabilidade
+### 3. Confiabilidade
 
 #### 3.1 Disponibilidade
 
@@ -32,7 +32,7 @@ O sistema estará disponível 24h por dia, pois mesmo que a loja esteja fechada,
 
 Qualquer informação preenchida pelos usuários será armazenada localmente, para que caso haja alguma falha no sistema, os usuários possam recuperar estas informações e continuar a utilização do sistema.
 
-### 4 Desempenho
+### 4. Desempenho
 
 #### 4.1 Tempo de Resposta
 
@@ -42,7 +42,7 @@ O sistema será capaz de atender às requisições em um intervalo de tempo méd
 
 O sistema suportará o acesso de pelo menos 10 usuários simultaneamente, visto que o escopo de abrangencia do sistema é pequeno, mas deve-se ter em vista a expansão do mesmo.
 
-### 5 Suportabilidade
+### 5. Suportabilidade
 
 #### 5.1 Padrão de Codificação
 
@@ -52,7 +52,7 @@ O sistema será implementado seguindo os padrões de codificação definidos pel
 
 A linguagem de programação utilizada deve ser portátil.
 
-### 6 Restrições de Design
+### 6. Restrições de Design
 
 #### 6.1 Linguagem de Programação
 
@@ -62,7 +62,7 @@ O sistema será desenvolvido utilizando a linguagem de programação Java, vers�
 
 O sistema utilizará o SGBD MySQL, versão 5.6.28, para a persistência de dados
 
-### 7 Padrões Aplicáveis
+### 7. Padrões Aplicáveis
 
 O sistema será desenvolvido utilizando o padrão MVC, que é um padrão de projeto arquitetural voltado para aplicações _Web_ onde as classes são divididas em 3 camadas:
 
@@ -72,7 +72,7 @@ O sistema será desenvolvido utilizando o padrão MVC, que é um padrão de proj
 
 > **Controller:** No controller é onde temos os métodos públicos que são chamados de actions, cada action é responsável por uma página do sistema. É a controller quem decide qual model usar; quais pedidos fazer para a model; qual combinação de views será usada para exibir os dados retornados pelo model.
 
-### 8 Licenciamento
+### 8. Licenciamento
 
 O _SmartStock_ será desenvolvido sob o uso da licença _GPL 3.0_. Esta é uma licença do tipo recíproca total, onde o código desenvolvido é aberto, e qualquer trabalho derivado de tal código deve também permanecer aberto, sob pena de leis aplicáveis à violação de licenças de software.
 
