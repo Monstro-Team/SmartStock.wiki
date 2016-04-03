@@ -11,7 +11,7 @@
 Modelagem e implementação do banco de dados para o SmartStock, para melhor visualização e entendimento sobre o mesmo.
 
 ### Modelo Entidade Relacionamento
-[Modelo](https://github.com/BMGWA/SisCot/wiki/Modelo-Entidade-Relacionamento)
+![1. Imagem MER ](https://raw.githubusercontent.com/Monstro-Team/SmartStock/images/images/database.png)
 
 ### Dicionário de Dados
 
