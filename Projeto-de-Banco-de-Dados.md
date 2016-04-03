@@ -1,13 +1,13 @@
 ### Histórico de Atualização
 | Data | Versão | Descrição | Responsável |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
-| 03/04/2016 | 1.0 | Criação do Documento | Gustavo Cavalcante |
-| 03/04/2016 | 1.1 | Elaboração do Documento| Gustavo Cavalcante |
-| 03/04/2016 | 1.2 | Inclusão de tabelas no dicionário de dados | Gustavo Cavalcante |
-| 03/04/2016 | 1.3 | Corrigindo formatação | Gustavo Cavalcante |
-| 03/04/2016 | 1.4 | Alterando tabelas | Gustavo Cavalcante |
-| 03/04/2016 | 1.5 | Acionando imagem do MER | Gustavo Cavalcante |
-| 03/04/2016 | 1.6 | Modificando nome da tabela Purchase | Gustavo Cavalcante |
+| 03/04/2016 | 0.1 | Criação do Documento | Gustavo Cavalcante |
+| 03/04/2016 | 0.2 | Elaboração do Documento| Gustavo Cavalcante |
+| 03/04/2016 | 0.3 | Inclusão de tabelas no dicionário de dados | Gustavo Cavalcante |
+| 03/04/2016 | 0.4 | Corrigindo formatação | Gustavo Cavalcante |
+| 03/04/2016 | 0.5 | Alterando tabelas | Gustavo Cavalcante |
+| 03/04/2016 | 0.6 | Acionando imagem do MER | Gustavo Cavalcante |
+| 03/04/2016 | 0.7 | Modificando nome da tabela Purchase | Gustavo Cavalcante |
 
 
 Modelagem e implementação do banco de dados para o SmartStock, para melhor visualização e entendimento sobre o mesmo.
