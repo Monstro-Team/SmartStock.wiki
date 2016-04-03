@@ -2,7 +2,7 @@
 | Data | Versão | Descrição | Responsável |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | 01/04/2016 | 1.0 | Criação do Documento | Gustavo Cavalcante |
-| 03/04/2016 | 1.0 | Adicão do diagrama de Caso de Uso | Gustavo Cavalcante |
+| 03/04/2016 | 1.1 | Adicão do diagrama de Caso de Uso | Gustavo Cavalcante |
 
 ## 1. Introdução
 Visa apresentar os casos de uso elicitados para a aplicação SmartStock.
