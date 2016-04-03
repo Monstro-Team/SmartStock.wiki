@@ -5,6 +5,7 @@
 | 03/04/2016 | 1.1 | Elaboração do Documento| Gustavo Cavalcante |
 | 03/04/2016 | 1.2 | Inclusão de tabelas no dicionário de dados | Gustavo Cavalcante |
 | 03/04/2016 | 1.3 | Corrigindo formatação | Gustavo Cavalcante |
+| 03/04/2016 | 1.4 | Alterando tabelas | Gustavo Cavalcante |
 
 
 Modelagem e implementação do banco de dados para o SmartStock, para melhor visualização e entendimento sobre o mesmo.
@@ -25,6 +26,9 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 |Brand_idBrand|INT|Chave estrangeira da tabela Brand|Não nulo|
 |quantityStock|INT|Descreve a quantidade no estoque do produto|Valor default = 0|
 |location|VARCHAR|Informa a localização do produto no estoque|Formato: numerodagaveta/cordenadax/cordenaday|
+|descriptionProduct|VARCHAR|Descricao do produto|Não nulo|
+|askBrandCar|VARCHAR|Marca do carro|Somente para produto tipo peça|
+|askModelCar|VARCHAR|Modelo do carro|Somente para produto tipo peça|
 
 #### Entidade: ProductType
 
@@ -40,15 +44,23 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 |idBrand|INT|Chave primaria|Não nulo|
 |descriptionBrand|VARCHAR|Informa o nome da marca|Não nulo|
 
-#### Entidade: Sale
+#### Entidade: Transaction
 
 |Atributo|Tipo|Descrição|Observação|
 |----|------|---------|-------|
-|idSale|INT|Chave primaria|Não nulo|
+|idTransaction|INT|Chave primaria|Não nulo|
 |Product_idProduct|INT|Chave estrangeira da tabela Product|Não nulo|
-|quantitySale|INT|Quantidades de produtos vendidos|Não nulo|
-|priceSale|FLOAT|Preço total da venda|Não nulo|
-|dateSale|DATE|Data da venda|formato: 'yyyy-mm-dd hh:mm:ss'|
+|quantityTransaction|INT|Quantidades de produtos negociados|Não nulo|
+|priceTransaction|FLOAT|Preço total da venda|Não nulo para venda|
+|dateTransaction|DATE|Data da venda|formato: 'yyyy-mm-dd hh:mm:ss'|
+|TransactionType_idTransactionType|INT|Chave estrangeira da tabela TransactionType|Não nulo|
+
+#### Entidade: TransactionType
+
+|Atributo|Tipo|Descrição|Observação|
+|----|------|---------|-------|
+|idTransactionType|INT|Chave primaria|Não nulo|
+|descriptionTransaction|VARCHAR|Descricao do tipo da transação|Não nulo|
 
 #### Entidade: Purchase
 
@@ -62,6 +74,9 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 |quantityPurchase|INT|Quantidade comprada|Não nulo|
 |quantitiesLeft|INT|Quantidade restante em estoque referente a esta compra|Não nulo|
 |datePurchase|DATE|Data da compra|formato: 'yyyy-mm-dd hh:mm:ss'|
+|Brand_idBrand|INT|Chave estrangeira da tabela Brand|Não nulo|
+|numberKey|INT|Numero de serie de uma chave|Somente para produto tipo chave|
+|tracker|VARCHAR|Código de rastreio por produto comprado na internet|Pode ser nulo|
 
 #### Entidade: User
 
@@ -87,7 +102,6 @@ Modelagem e implementação do banco de dados para o SmartStock, para melhor vis
 |nameProvider|VARCHAR|Nome da empresa|Não nulo|
 |nameSalesman|VARCHAR|Nome do vendedor|Não nulo|
 |telephoneSalesman|VARCHAR|Telefone do vendedor|formato: (xx)xxxx-xxxx|
-
 
 
 
