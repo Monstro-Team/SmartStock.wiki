@@ -556,11 +556,11 @@
 
 <table>
   <tr>
-    <td colspan="2"><b>UC011 - Visualizar compra</b></td>
+    <td colspan="2"><b>UC011 - Visualizar estoque</b></td>
   </tr>
   <tr>
     <td>Objetivo:</td>
-    <td>Visualizar histórico de todas as compras realizadas.</td>
+    <td>Visualizar histórico de todos os produto estocados.</td>
   </tr>
   <tr>
     <td>Requisitos:</td>
@@ -592,7 +592,7 @@
   </tr>
   <tr>
     <td>Fluxo principal:</td>
-    <td>1) Usuário visualiza lista de todos os estoques ordenados pela data. <br>2) Usuário seleciona uma compra. <br>3) Usuário visualiza detalhes da compra. <br>4) Caso de uso encerrado.</td>
+    <td>1) Usuário visualiza lista de todos os registros de estoque ordenados pela data. <br>2) Usuário seleciona um registro. <br>3) Usuário visualiza detalhes do registro <br>4) Caso de uso encerrado.</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
@@ -600,7 +600,7 @@
   </tr>
   <tr>
     <td>Fluxo exceção:</td>
-    <td>1a) Usuário recebe mensagem que não há estocagens naquele intervalo de tempo.<br></td>
+    <td>1a) Usuário recebe mensagem que não há registros de estoque naquele intervalo de tempo.<br></td>
   </tr>
   <tr>
     <td>Validações:</td>
@@ -626,7 +626,7 @@
   </tr>
   <tr>
     <td>Prioridade:</td>
-    <td>Alta</td>nsf
+    <td>Alta</td>
   </tr>
   <tr>
     <td>Pré-condição:</td>
