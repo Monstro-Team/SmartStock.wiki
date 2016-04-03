@@ -9,6 +9,7 @@
 |01/04/2016|0.5|Corrigindo inconsistências |Gustavo Cavalcante|
 |01/04/2016|0.6|Inclusão do UC013 |Gustavo Cavalcante|
 |03/04/2016|0.7|Edição dos casos de uso UC001 e UC013|Gustavo Cavalcante|
+|03/04/2016|0.8|Corrigindo inconsistências|Gustavo Cavalcante|
 
 ----
 
@@ -501,11 +502,11 @@
 
 <table>
   <tr>
-    <td colspan="2"><b>UC010 - Realizar compra</b></td>
+    <td colspan="2"><b>UC010 - Estocar produto</b></td>
   </tr>
   <tr>
     <td>Objetivo:</td>
-    <td>Comprar um determinado produto de um fornecedor.</td>
+    <td>Estocar um determinado produto de um fornecedor.</td>
   </tr>
   <tr>
     <td>Requisitos:</td>
@@ -537,7 +538,7 @@
   </tr>
   <tr>
     <td>Fluxo principal:</td>
-    <td>1) Usuário seleciona o produto que será comprado. <br> 2) Usuário seleciona o fornecedor daquela compra. <br>3) Usuário preenche a quantidade que será comprada. <br>4) Usuário preenche o preço da compra. <br>5) Usuário confirma nova compra. <br> 6) Caso de uso atualizar estoque é chamado. <br>7) Caso de uso encerrado.</td>
+    <td>1) Usuário seleciona o produto que será estocado. <br> 2) Usuário seleciona o fornecedor daquele estoque. <br>3) Usuário preenche a quantidade que será estocada. <br>4) Usuário preenche o preço do estoque a ser adicionado. <br>5) Usuário confirma nova estocagem. <br> 6) Caso de uso atualizar estoque é chamado. <br>7) Caso de uso encerrado.</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
@@ -575,7 +576,7 @@
   </tr>
   <tr>
     <td>Pré-condição:</td>
-    <td>Estar logado na aplicação e ter compras registradas.</td>
+    <td>Estar logado na aplicação e ter estoques registradas.</td>
   </tr>
   <tr>
     <td>Frequência de uso:</td>
@@ -591,7 +592,7 @@
   </tr>
   <tr>
     <td>Fluxo principal:</td>
-    <td>1) Usuário visualiza lista de todas as compras ordenadas pela data. <br>2) Usuário seleciona uma compra. <br>3) Usuário visualiza detalhes da compra. <br>4) Caso de uso encerrado.</td>
+    <td>1) Usuário visualiza lista de todos os estoques ordenados pela data. <br>2) Usuário seleciona uma compra. <br>3) Usuário visualiza detalhes da compra. <br>4) Caso de uso encerrado.</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
@@ -599,7 +600,7 @@
   </tr>
   <tr>
     <td>Fluxo exceção:</td>
-    <td>1a) Usuário recebe mensagem que não há compras naquele intervalo de tempo.<br></td>
+    <td>1a) Usuário recebe mensagem que não há estocagens naquele intervalo de tempo.<br></td>
   </tr>
   <tr>
     <td>Validações:</td>
@@ -625,11 +626,11 @@
   </tr>
   <tr>
     <td>Prioridade:</td>
-    <td>Alta</td>
+    <td>Alta</td>nsf
   </tr>
   <tr>
     <td>Pré-condição:</td>
-    <td>Realizar compra ou venda.</td>
+    <td>Estocar produtos ou tra</td>
   </tr>
   <tr>
     <td>Frequência de uso:</td>
@@ -683,7 +684,7 @@
   </tr>
   <tr>
     <td>Pré-condição:</td>
-    <td>Estar logado na aplicação , possuir compras cadastradas.</td>
+    <td>Estar logado na aplicação , possuir estoques cadastrados.</td>
   </tr>
   <tr>
     <td>Frequência de uso:</td>
@@ -699,7 +700,7 @@
   </tr>
   <tr>
     <td>Fluxo principal:</td>
-    <td>1) Usuário visualiza lista de produtos e seleciona o produto a ser negociado. <br>2) Usuário seleciona a compra vinculada aquele produto. <br>3) Usuário preenche a quantidade que será negociada. <br>4) Usuário seleciona o tipo da transação. <br>5) Usuário confirma nova transação. <br> 6) Caso de uso atualizar estoque é chamado. <br>7) Caso de uso encerrado.</td>
+    <td>1) Usuário visualiza lista de produtos e seleciona o produto a ser negociado. <br>2) Usuário seleciona o estoque vinculado aquele produto. <br>3) Usuário preenche a quantidade que será negociada. <br>4) Usuário seleciona o tipo da transação. <br>5) Usuário confirma nova transação. <br> 6) Caso de uso atualizar estoque é chamado. <br>7) Caso de uso encerrado.</td>
   </tr>
   <tr>
     <td>Fluxo alternativo:</td>
