@@ -27,7 +27,6 @@ Os pontos abordados neste documento serão os seguintes ao longo da fase de conc
 ## 2. Modelo de Caso de Uso
 O sistema tem interface com os seguintes atores:
 * Gerente
-* Atendente
 
 ### 2.1. Especificação dos Casos de Uso
 
