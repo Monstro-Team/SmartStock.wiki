@@ -3,7 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |17/03/2016|0.1|Criação do documento|Luis Henrique|
-|03/04/2016|0.2|Adicionado imagem do diagrama arquitetural|Luis Henrique|
+|03/04/2016|0.2|Adicionado imagem do diagrama arquitetural<br>Referenciado o documento "Glossário" no tópico 1.2|Luis Henrique|
 
 ----
 
@@ -16,8 +16,7 @@ Diagrama arquitetural da relação entre os pacotes que há na aplicação Smart
 Este documento tem como finalidade promover a possíbilidade de observar como é tratado os componentes da aplicação, tanto sua divisão e suas relações.
 
 #### 1.2 Definições, Acrônimos e Abreviações
-* MVC - Model, View, Controller 
-* DAO - Data Access Object(Objeto de Acesso ao Banco)
+Tudo relacionado a esse tópico se encontra no documento chamado "Glossário".
 
 #### 1.3 Referências
 
