@@ -54,9 +54,9 @@ Os seguintes artefatos serão finalizados e entregues para avaliação ao fim da
 
 ### 4. Casos de Uso
 
-* UC-001: Caso de Uso 001<br>
-* UC-002: Caso de Uso 002<br>
-* UC-003: Caso de Uso 003<br>
-* UC-004: Caso de Uso 004<br>
+* UC-001: Cadastrar Produto<br>
+* UC-002: Editar Produto<br>
+* UC-003: Deletar Produto<br>
+* UC-004: Visualizar Produto<br>
 
 ----
