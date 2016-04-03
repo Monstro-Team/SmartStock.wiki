@@ -50,7 +50,7 @@
 * Caso de uso: UC003 - Deletar produto
 
 ##### 1.3.3 Pré-Condições
-    Um usuário que tenha os privilégios necessários, tendo efetuado o login e acessado a página de deleção de dados dos produtos e o produto sem nenhuma vinculação com estoque(sem registros de estoque).
+* Um usuário que tenha os privilégios necessários, tendo efetuado o login e acessado a página de deleção de dados dos produtos e o produto sem nenhuma vinculação com estoque(sem registros de estoque).
 
 ##### 1.3.4 Pós-Condições
 * Registro de produto não constando no banco de dados e lista de produtos atualizada.
