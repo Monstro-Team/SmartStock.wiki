@@ -156,7 +156,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Campos:</td>
-    <td>Status do produto<br>Nome do produto<br>descrição<br>quantidade mínima de estoque<br>localização(gaveta, x, y)</td>
+    <td>Status do produto<br>Nome do produto<br>descrição<br>quantidade mínima de estoque<br>localização(gaveta, x, y)<br>tipo do produto<br>marca</td>
   </tr>
   <tr>
     <td>Fluxo principal:</td>
@@ -172,7 +172,7 @@ Template Caso de Uso
   </tr>
   <tr>
     <td>Validações:</td>
-    <td>Nome do produto não nulo, quantidade mínima maior que zero, localização não nula.</td>
+    <td>Nome do produto não nulo, quantidade mínima maior que zero, localização não nula, tipo não nulo, marca não nula</td>
   </tr>
 </table>
 
