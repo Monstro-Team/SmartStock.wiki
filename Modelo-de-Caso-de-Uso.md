@@ -3,6 +3,7 @@
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | 01/04/2016 | 1.0 | Criação do Documento | Gustavo Cavalcante |
 | 03/04/2016 | 1.1 | Adicão do diagrama de Caso de Uso | Gustavo Cavalcante |
+| 03/04/2016 | 1.2 | Edição do diagrama de Caso de Uso | Gustavo Cavalcante |
 
 ## 1. Introdução
 Visa apresentar os casos de uso elicitados para a aplicação SmartStock.
@@ -33,4 +34,4 @@ O sistema tem interface com os seguintes atores:
 Todos os casos de uso estão especificados na [Especificação de Caso de Uso] ( https://github.com/Monstro-Team/SmartStock/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso )
 
 ### 2.2. Diagrama de Caso de Uso
-![1. Imagem Diagrama de Caso de Uso](https://github.com/Monstro-Team/SmartStock/blob/images/images/diagrama_caso_de_uso.png?raw=true)
+![1. Imagem Diagrama de Caso de Uso](https://github.com/Monstro-Team/SmartStock/blob/images/images/diagram2.png?raw=true)
