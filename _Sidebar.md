@@ -4,7 +4,7 @@
 
 ### Projeto
 
-> :+1: [Documento de Visão](https://github.com/Monstro-Team/SmartStock/wiki/Documento-de-Vis%C3%A3o) <br>
+> :100: [Documento de Visão](https://github.com/Monstro-Team/SmartStock/wiki/Documento-de-Vis%C3%A3o) <br>
 > :+1: [Especificação Suplementar](https://github.com/Monstro-Team/SmartStock/wiki/Especifica%C3%A7%C3%A3o-Suplementar)<br>
 > :+1: [Glossário](https://github.com/Monstro-Team/SmartStock/wiki/Glossário)<br>
 > :100: [Modelagem de Caso de Uso](https://github.com/Monstro-Team/SmartStock/wiki/Modelo-de-Caso-de-Uso)<br>
@@ -13,7 +13,7 @@
 > [* Plano de Desenvolvimento de Software]()<br>
 > [:-1: Plano de Medição](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-medi%C3%A7%C3%A3o)<br>
 > [:100:  Regras de Negócio](https://github.com/Monstro-Team/SmartStock/wiki/Regras-de-neg%C3%B3cio)<br>
-> [:-1: Contrato de Operações](https://github.com/Monstro-Team/SmartStock/wiki/Contrato-de-Opera%C3%A7%C3%B5es)<br>
+> [:100: Contrato de Operações](https://github.com/Monstro-Team/SmartStock/wiki/Contrato-de-Opera%C3%A7%C3%B5es)<br>
 > :-1: [Plano de Iterações](https://github.com/Monstro-Team/SmartStock/wiki/Plano-de-Itera%C3%A7%C3%B5es)
 
 ### Diagramas
