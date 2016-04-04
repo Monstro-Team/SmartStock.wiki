@@ -47,10 +47,10 @@ Os seguintes artefatos serão finalizados e entregues para avaliação ao fim da
 |Regras de Negócio|Regras existentes no domínio do negócio|Luís Henrique|
 |Plano de Iteração|Planejamento dividido em iterações|Jonathan Rufino|
 |Diagrama de Caso de Uso|Casos de Uso identificados|Gustavo Cavalvante|
-|Organização<br>Repositório<br>Wiki||Jonathan Rufino|
+|Organização<br>Repositório<br>Wiki|Organização dos Artefatos e código|Jonathan Rufino|
 |Glossário|Definição dos termos e siglas presentes na documentação|Luís Henrique|
 |Casos de Uso|Descricação dos Casos de Uso priorizados|Laércio Silva|
-|Diagrama de Classes||Gustavo Cavalvante|
+|Diagrama de Classes|Modelagem das classes do sistema|Gustavo Cavalvante|
 
 ### 4. Casos de Uso
 
