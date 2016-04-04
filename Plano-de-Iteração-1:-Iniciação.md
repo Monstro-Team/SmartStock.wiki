@@ -43,13 +43,13 @@ Os seguintes artefatos serão finalizados e entregues para avaliação ao fim da
 
 |Artefato|Descrição|Mantenedor|
 |--------|---------|:--------:|
-|Documento de Visão||Laércio Silva|
-|Regras de Negócio||Luís Henrique|
-|Plano de Iteração||Jonathan Rufino|
-|Diagrama de Caso de Uso||Gustavo Cavalvante|
+|Documento de Visão|Visão geral do projeto|Laércio Silva|
+|Regras de Negócio|Regras existentes no domínio do negócio|Luís Henrique|
+|Plano de Iteração|Planejamento dividido em iterações|Jonathan Rufino|
+|Diagrama de Caso de Uso|Casos de Uso identificados|Gustavo Cavalvante|
 |Organização<br>Repositório<br>Wiki||Jonathan Rufino|
-|Glossário||Luís Henrique|
-|Casos de Uso||Laércio Silva|
+|Glossário|Definição dos termos e siglas presentes na documentação|Luís Henrique|
+|Casos de Uso|Descricação dos Casos de Uso priorizados|Laércio Silva|
 |Diagrama de Classes||Gustavo Cavalvante|
 
 ### 4. Casos de Uso
