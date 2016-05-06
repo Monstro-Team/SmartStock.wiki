@@ -1,0 +1,1 @@
+![Diagrama de Classes](https://github.com/Monstro-Team/SmartStock/blob/images/images/DiagramaDeClasses.png?raw=true)
